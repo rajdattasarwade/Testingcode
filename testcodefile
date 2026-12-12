@@ -1,0 +1,56 @@
+Console.WriteLine("Hello, Rajdatta!");
+Console.WriteLine("I have started learning C#");
+Console.WriteLine("My goal is to become a .Net Full Stack Developer");
+
+string name = "Rajdatta";
+int age = 40;
+double salary = 10000.50;
+bool isDeveloper = true;
+string technology = "Angular";
+bool isLearningDotNet = true;
+
+
+Console.WriteLine(name);
+Console.WriteLine(age);
+Console.WriteLine(salary);
+Console.WriteLine(isDeveloper);
+
+Console.WriteLine($"My name is {name}");
+Console.WriteLine($"My age is {40}");
+Console.WriteLine($"My current technology is {technology}");
+Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
+
+
+// Console.WriteLine("Enter your name : ");
+// string? yourname = Console.ReadLine();
+// Console.WriteLine("Enter your favourite programming language : ");
+// string? language = Console.ReadLine();
+// Console.WriteLine($"Hello {yourname}");
+// Console.WriteLine($"Your Favourite programming language is : {language}");
+
+// Console.WriteLine("Enter your age : ");
+// int yourage = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine($"Your current age is : {yourage}");
+// Console.WriteLine($"After 5 years, your age will be {yourage + 5}");
+
+
+int a = 20;
+int b = 6;
+
+Console.WriteLine($"Addittion: {a + b}");
+Console.WriteLine($"Substraction: {a - b}");
+Console.WriteLine($"Mulitiplication: {a * b}");
+Console.WriteLine($"Division: {a / b}");
+Console.WriteLine($"Remainder: {a % b}");
+
+Console.WriteLine("Enter your first number: ");
+int numone = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Enter your second number: ");
+int numtwo = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine($"Addittion: {numone + numtwo}");
+Console.WriteLine($"Substraction: {numone - numtwo}");
+Console.WriteLine($"Mulitiplication: {numone * numtwo}");
+Console.WriteLine($"Division: {numone / numtwo}");
+Console.WriteLine($"Remainder: {numone % numtwo}");
+
