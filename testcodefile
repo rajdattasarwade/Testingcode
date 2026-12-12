@@ -1,24 +1,24 @@
-Console.WriteLine("Hello, Rajdatta!");
-Console.WriteLine("I have started learning C#");
-Console.WriteLine("My goal is to become a .Net Full Stack Developer");
+// Console.WriteLine("Hello, Rajdatta!");
+// Console.WriteLine("I have started learning C#");
+// Console.WriteLine("My goal is to become a .Net Full Stack Developer");
 
-string name = "Rajdatta";
-int age = 40;
-double salary = 10000.50;
-bool isDeveloper = true;
-string technology = "Angular";
-bool isLearningDotNet = true;
+// string name = "Rajdatta";
+// int age = 40;
+// double salary = 10000.50;
+// bool isDeveloper = true;
+// string technology = "Angular";
+// bool isLearningDotNet = true;
 
 
-Console.WriteLine(name);
-Console.WriteLine(age);
-Console.WriteLine(salary);
-Console.WriteLine(isDeveloper);
+// Console.WriteLine(name);
+// Console.WriteLine(age);
+// Console.WriteLine(salary);
+// Console.WriteLine(isDeveloper);
 
-Console.WriteLine($"My name is {name}");
-Console.WriteLine($"My age is {40}");
-Console.WriteLine($"My current technology is {technology}");
-Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
+// Console.WriteLine($"My name is {name}");
+// Console.WriteLine($"My age is {40}");
+// Console.WriteLine($"My current technology is {technology}");
+// Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
 
 
 // Console.WriteLine("Enter your name : ");
@@ -34,23 +34,48 @@ Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
 // Console.WriteLine($"After 5 years, your age will be {yourage + 5}");
 
 
-int a = 20;
-int b = 6;
+// int a = 20;
+// int b = 6;
 
-Console.WriteLine($"Addittion: {a + b}");
-Console.WriteLine($"Substraction: {a - b}");
-Console.WriteLine($"Mulitiplication: {a * b}");
-Console.WriteLine($"Division: {a / b}");
-Console.WriteLine($"Remainder: {a % b}");
+// Console.WriteLine($"Addittion: {a + b}");
+// Console.WriteLine($"Substraction: {a - b}");
+// Console.WriteLine($"Mulitiplication: {a * b}");
+// Console.WriteLine($"Division: {a / b}");
+// Console.WriteLine($"Remainder: {a % b}");
 
-Console.WriteLine("Enter your first number: ");
-int numone = Convert.ToInt32(Console.ReadLine());
-Console.WriteLine("Enter your second number: ");
-int numtwo = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Enter your first number: ");
+// int numone = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Enter your second number: ");
+// int numtwo = Convert.ToInt32(Console.ReadLine());
 
-Console.WriteLine($"Addittion: {numone + numtwo}");
-Console.WriteLine($"Substraction: {numone - numtwo}");
-Console.WriteLine($"Mulitiplication: {numone * numtwo}");
-Console.WriteLine($"Division: {numone / numtwo}");
-Console.WriteLine($"Remainder: {numone % numtwo}");
+// Console.WriteLine($"Addittion: {numone + numtwo}");
+// Console.WriteLine($"Substraction: {numone - numtwo}");
+// Console.WriteLine($"Mulitiplication: {numone * numtwo}");
+// Console.WriteLine($"Division: {numone / numtwo}");
+// Console.WriteLine($"Remainder: {numone % numtwo}");
+
+
+// ----------------- Comparison operators ---------------------
+// int a = 20;
+// int b = 10;
+
+// Console.WriteLine(a == b);
+// Console.WriteLine(a != b);
+// Console.WriteLine(a > b);
+// Console.WriteLine(a < b);
+// Console.WriteLine(a >= b);
+// Console.WriteLine(a <= b);
+
+Console.WriteLine("Enter your first number : ");
+int a = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Enter your second number : ");
+int b = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine($"Are numbers equal ? {a == b}" );
+Console.WriteLine($"Are numbers different ? {a != b}" );
+Console.WriteLine($"Is first number greater ? {a > b}" );
+Console.WriteLine($"Is first number smaller ? {a < b}" );
+Console.WriteLine($"Is first number greater than or equal to second ? {a >= b}" );
+
+
 
