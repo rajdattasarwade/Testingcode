@@ -66,16 +66,45 @@
 // Console.WriteLine(a >= b);
 // Console.WriteLine(a <= b);
 
-Console.WriteLine("Enter your first number : ");
-int a = Convert.ToInt32(Console.ReadLine());
-Console.WriteLine("Enter your second number : ");
-int b = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Enter your first number : ");
+// int a = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Enter your second number : ");
+// int b = Convert.ToInt32(Console.ReadLine());
 
-Console.WriteLine($"Are numbers equal ? {a == b}" );
-Console.WriteLine($"Are numbers different ? {a != b}" );
-Console.WriteLine($"Is first number greater ? {a > b}" );
-Console.WriteLine($"Is first number smaller ? {a < b}" );
-Console.WriteLine($"Is first number greater than or equal to second ? {a >= b}" );
+// Console.WriteLine($"Are numbers equal ? {a == b}" );
+// Console.WriteLine($"Are numbers different ? {a != b}" );
+// Console.WriteLine($"Is first number greater ? {a > b}" );
+// Console.WriteLine($"Is first number smaller ? {a < b}" );
+// Console.WriteLine($"Is first number greater than or equal to second ? {a >= b}" );
 
 
+// int age = 20;
+
+// if(age >= 18)
+// {
+//     Console.WriteLine("You are eligible to vote");
+// }
+// else 
+// {
+//     Console.WriteLine("You are not eligible to vote");
+// }
+
+Console.WriteLine("Enter employee name : ");
+string? yourname = Console.ReadLine();
+Console.WriteLine("Enter monthly salary : ");
+decimal salary = Convert.ToDecimal(Console.ReadLine());
+Console.WriteLine($"Monthly Salary: {salary}");
+
+Console.WriteLine($"Employee Name: {yourname}");
+if (salary >= 100000)
+{
+    Console.WriteLine("Salary Category: High Salary");
+}
+else if (salary >= 50000 || salary < 100000)
+{
+    Console.WriteLine("Salary Category: Medium Salary");
+}
+else {
+    Console.WriteLine("Salary Category: Low Salary");
+}
 
