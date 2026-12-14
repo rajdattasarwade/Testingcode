@@ -103,30 +103,75 @@
 //     Console.WriteLine("Salary Category: Low Salary");
 // }
 
-Console.WriteLine("Accept the patient's age : ");
-int patientage = Convert.ToInt32(Console.ReadLine());
-Console.WriteLine("Does a patient have an appointment? ");
-bool appointment = Convert.ToBoolean(Console.ReadLine());
-Console.WriteLine($"Is doctor available?");
-bool availability = Convert.ToBoolean(Console.ReadLine());
+// Console.WriteLine("Accept the patient's age : ");
+// int patientage = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Does a patient have an appointment? ");
+// bool appointment = Convert.ToBoolean(Console.ReadLine());
+// Console.WriteLine($"Is doctor available?");
+// bool availability = Convert.ToBoolean(Console.ReadLine());
 
-if (patientage >= 18 && appointment == true)
+// if (patientage >= 18 && appointment == true)
+// {
+//     Console.WriteLine("Patient meets the appointment requirements");
+// }
+// if (patientage < 18 || !appointment)
+// {
+//     Console.WriteLine("Patient requires addittional assistance");
+// }
+// else
+// {
+//     Console.WriteLine("No addittional assistance required");
+// }
+// if (!availability)
+// {
+//     Console.WriteLine("Doctor is currently unavailable");
+// }
+// else
+// {
+//     Console.WriteLine("Doctor is available");
+// }
+
+Console.WriteLine("Employee name: ");
+string? empname = Console.ReadLine();
+Console.WriteLine("Monthly salary: ");
+decimal salary = Convert.ToDecimal(Console.ReadLine());
+Console.WriteLine("Years of experience ");
+int yrsofexp = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine($"Employeee is permanent? ");
+bool permanent = Convert.ToBoolean(Console.ReadLine());
+
+Console.WriteLine($"Employee name: {empname}");
+Console.WriteLine($"Monthly salary: {salary}");
+Console.WriteLine($"Years of experience {yrsofexp}");
+Console.WriteLine($"Employeee is permanent? {permanent}");
+if (permanent)
 {
-    Console.WriteLine("Patient meets the appointment requirements");
-}
-if (patientage < 18 && appointment == false)
-{
-    Console.WriteLine("Patient requires addittional assistance");
+    if (yrsofexp >= 5)
+    {
+        Console.WriteLine("Employee is eligible for bonus");
+        if (salary >= 100000)
+        {
+            decimal bonus = salary * 20 / 100;
+            Console.WriteLine("Bonus Percentage: 20%");
+            Console.WriteLine($"Bonus Amount: {bonus}");
+            Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+        }
+        else
+        {
+            decimal bonus = salary * 10 / 100;
+            Console.WriteLine("Bonus Percentage: 10%");
+            Console.WriteLine($"Bonus Amount: {bonus}");
+            Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+        }
+    }
+    else
+    {
+        Console.WriteLine("Not eligible: Less than 5 years experience");
+        Console.WriteLine($"Total Salary: {salary}");
+    }
 }
 else
 {
-    Console.WriteLine("No addittional assistance required");
-}
-if (!availability)
-{
-    Console.WriteLine("Doctor is currently unavailable");
-}
-else
-{
-    Console.WriteLine("Doctor is available");
+    Console.WriteLine("Not eligible: Employee is not permanent");
+    Console.WriteLine($"Total Salary: {salary}");
 }
