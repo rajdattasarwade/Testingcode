@@ -131,47 +131,79 @@
 //     Console.WriteLine("Doctor is available");
 // }
 
-Console.WriteLine("Employee name: ");
-string? empname = Console.ReadLine();
-Console.WriteLine("Monthly salary: ");
-decimal salary = Convert.ToDecimal(Console.ReadLine());
-Console.WriteLine("Years of experience ");
-int yrsofexp = Convert.ToInt32(Console.ReadLine());
-Console.WriteLine($"Employeee is permanent? ");
-bool permanent = Convert.ToBoolean(Console.ReadLine());
+// Console.WriteLine("Employee name: ");
+// string? empname = Console.ReadLine();
+// Console.WriteLine("Monthly salary: ");
+// decimal salary = Convert.ToDecimal(Console.ReadLine());
+// Console.WriteLine("Years of experience ");
+// int yrsofexp = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine($"Employeee is permanent? ");
+// bool permanent = Convert.ToBoolean(Console.ReadLine());
 
-Console.WriteLine($"Employee name: {empname}");
-Console.WriteLine($"Monthly salary: {salary}");
-Console.WriteLine($"Years of experience {yrsofexp}");
-Console.WriteLine($"Employeee is permanent? {permanent}");
-if (permanent)
+// Console.WriteLine($"Employee name: {empname}");
+// Console.WriteLine($"Monthly salary: {salary}");
+// Console.WriteLine($"Years of experience {yrsofexp}");
+// Console.WriteLine($"Employeee is permanent? {(permanent ? "Permanent" : "Contract")}");
+// if (permanent)
+// {
+//     if (yrsofexp >= 5)
+//     {
+//         Console.WriteLine("Employee is eligible for bonus");
+//         if (salary >= 100000)
+//         {
+//             decimal bonus = salary * 20 / 100;
+//             Console.WriteLine("Bonus Percentage: 20%");
+//             Console.WriteLine($"Bonus Amount: {bonus}");
+//             Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+//         }
+//         else
+//         {
+//             decimal bonus = salary * 10 / 100;
+//             Console.WriteLine("Bonus Percentage: 10%");
+//             Console.WriteLine($"Bonus Amount: {bonus}");
+//             Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+//         }
+//     }
+//     else
+//     {
+//         Console.WriteLine("Not eligible: Less than 5 years experience");
+//         Console.WriteLine($"Total Salary: {salary}");
+//     }
+// }
+// else
+// {
+//     Console.WriteLine("Not eligible: Employee is not permanent");
+//     Console.WriteLine($"Total Salary: {salary}");
+// }
+
+Console.WriteLine("Select a deparment");
+Console.WriteLine("1. Cardiology");
+Console.WriteLine("2. Neurology");
+Console.WriteLine("3. Orthopedics");
+Console.WriteLine("4. Dermatology ");
+Console.WriteLine("5. Pediatrics");
+
+Console.WriteLine("Enter department number: ");
+int department = Convert.ToInt32(Console.ReadLine());
+
+switch (department)
 {
-    if (yrsofexp >= 5)
-    {
-        Console.WriteLine("Employee is eligible for bonus");
-        if (salary >= 100000)
-        {
-            decimal bonus = salary * 20 / 100;
-            Console.WriteLine("Bonus Percentage: 20%");
-            Console.WriteLine($"Bonus Amount: {bonus}");
-            Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
-        }
-        else
-        {
-            decimal bonus = salary * 10 / 100;
-            Console.WriteLine("Bonus Percentage: 10%");
-            Console.WriteLine($"Bonus Amount: {bonus}");
-            Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
-        }
-    }
-    else
-    {
-        Console.WriteLine("Not eligible: Less than 5 years experience");
-        Console.WriteLine($"Total Salary: {salary}");
-    }
-}
-else
-{
-    Console.WriteLine("Not eligible: Employee is not permanent");
-    Console.WriteLine($"Total Salary: {salary}");
+    case 1:
+        Console.WriteLine("You selected Cardiology department");
+        break;
+    case 2:
+        Console.WriteLine("You selected Neurology department");
+        break;
+    case 3:
+        Console.WriteLine("You selected Orthopedics department");
+        break;
+    case 4:
+        Console.WriteLine("You selected Dermatology department");
+        break;
+    case 5:
+        Console.WriteLine("You selected Pediatrics department");
+        break;
+    default:
+        Console.WriteLine("Invalid department selection");
+        break;
 }
