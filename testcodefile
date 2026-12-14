@@ -208,11 +208,22 @@
 //         break;
 // }
 
-Console.WriteLine("Enter a number: ");
-int multiplicationNumber = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Enter a number: ");
+// int multiplicationNumber = Convert.ToInt32(Console.ReadLine());
 
-Console.WriteLine("Multiplication table for your entered number:");
-for (int i = 1; i <= 10; i++)
+// Console.WriteLine("Multiplication table for your entered number:");
+// for (int i = 1; i <= 10; i++)
+// {
+//     Console.WriteLine($"{multiplicationNumber} x {i} = {(multiplicationNumber * i)}");
+// }
+
+Console.WriteLine("Enter a number: ");
+int sumOfNumber = Convert.ToInt32(Console.ReadLine());
+int totalNumbers = 0;
+int i = 1;
+while (i <= sumOfNumber)
 {
-    Console.WriteLine($"{multiplicationNumber} x {i} = {(multiplicationNumber * i)}");
+    totalNumbers = totalNumbers + i;
+    i++;
 }
+Console.WriteLine($"Sum of Numbers from {i - sumOfNumber} to {sumOfNumber} : {totalNumbers}");
