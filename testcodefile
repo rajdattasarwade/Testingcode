@@ -9,7 +9,6 @@
 // string technology = "Angular";
 // bool isLearningDotNet = true;
 
-
 // Console.WriteLine(name);
 // Console.WriteLine(age);
 // Console.WriteLine(salary);
@@ -19,7 +18,6 @@
 // Console.WriteLine($"My age is {40}");
 // Console.WriteLine($"My current technology is {technology}");
 // Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
-
 
 // Console.WriteLine("Enter your name : ");
 // string? yourname = Console.ReadLine();
@@ -32,7 +30,6 @@
 // int yourage = Convert.ToInt32(Console.ReadLine());
 // Console.WriteLine($"Your current age is : {yourage}");
 // Console.WriteLine($"After 5 years, your age will be {yourage + 5}");
-
 
 // int a = 20;
 // int b = 6;
@@ -53,7 +50,6 @@
 // Console.WriteLine($"Mulitiplication: {numone * numtwo}");
 // Console.WriteLine($"Division: {numone / numtwo}");
 // Console.WriteLine($"Remainder: {numone % numtwo}");
-
 
 // ----------------- Comparison operators ---------------------
 // int a = 20;
@@ -77,34 +73,60 @@
 // Console.WriteLine($"Is first number smaller ? {a < b}" );
 // Console.WriteLine($"Is first number greater than or equal to second ? {a >= b}" );
 
-
 // int age = 20;
 
 // if(age >= 18)
 // {
 //     Console.WriteLine("You are eligible to vote");
 // }
-// else 
+// else
 // {
 //     Console.WriteLine("You are not eligible to vote");
 // }
 
-Console.WriteLine("Enter employee name : ");
-string? yourname = Console.ReadLine();
-Console.WriteLine("Enter monthly salary : ");
-decimal salary = Convert.ToDecimal(Console.ReadLine());
-Console.WriteLine($"Monthly Salary: {salary}");
+// Console.WriteLine("Enter employee name : ");
+// string? yourname = Console.ReadLine();
+// Console.WriteLine("Enter monthly salary : ");
+// decimal salary = Convert.ToDecimal(Console.ReadLine());
+// Console.WriteLine($"Monthly Salary: {salary}");
 
-Console.WriteLine($"Employee Name: {yourname}");
-if (salary >= 100000)
-{
-    Console.WriteLine("Salary Category: High Salary");
-}
-else if (salary >= 50000 || salary < 100000)
-{
-    Console.WriteLine("Salary Category: Medium Salary");
-}
-else {
-    Console.WriteLine("Salary Category: Low Salary");
-}
+// Console.WriteLine($"Employee Name: {yourname}");
+// if (salary >= 100000)
+// {
+//     Console.WriteLine("Salary Category: High Salary");
+// }
+// else if (salary >= 50000 && salary < 100000)
+// {
+//     Console.WriteLine("Salary Category: Medium Salary");
+// }
+// else {
+//     Console.WriteLine("Salary Category: Low Salary");
+// }
 
+Console.WriteLine("Accept the patient's age : ");
+int patientage = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Does a patient have an appointment? ");
+bool appointment = Convert.ToBoolean(Console.ReadLine());
+Console.WriteLine($"Is doctor available?");
+bool availability = Convert.ToBoolean(Console.ReadLine());
+
+if (patientage >= 18 && appointment == true)
+{
+    Console.WriteLine("Patient meets the appointment requirements");
+}
+if (patientage < 18 && appointment == false)
+{
+    Console.WriteLine("Patient requires addittional assistance");
+}
+else
+{
+    Console.WriteLine("No addittional assistance required");
+}
+if (!availability)
+{
+    Console.WriteLine("Doctor is currently unavailable");
+}
+else
+{
+    Console.WriteLine("Doctor is available");
+}
