@@ -176,34 +176,43 @@
 //     Console.WriteLine($"Total Salary: {salary}");
 // }
 
-Console.WriteLine("Select a deparment");
-Console.WriteLine("1. Cardiology");
-Console.WriteLine("2. Neurology");
-Console.WriteLine("3. Orthopedics");
-Console.WriteLine("4. Dermatology ");
-Console.WriteLine("5. Pediatrics");
+// Console.WriteLine("Select a deparment");
+// Console.WriteLine("1. Cardiology");
+// Console.WriteLine("2. Neurology");
+// Console.WriteLine("3. Orthopedics");
+// Console.WriteLine("4. Dermatology ");
+// Console.WriteLine("5. Pediatrics");
 
-Console.WriteLine("Enter department number: ");
-int department = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine("Enter department number: ");
+// int department = Convert.ToInt32(Console.ReadLine());
 
-switch (department)
+// switch (department)
+// {
+//     case 1:
+//         Console.WriteLine("You selected Cardiology department");
+//         break;
+//     case 2:
+//         Console.WriteLine("You selected Neurology department");
+//         break;
+//     case 3:
+//         Console.WriteLine("You selected Orthopedics department");
+//         break;
+//     case 4:
+//         Console.WriteLine("You selected Dermatology department");
+//         break;
+//     case 5:
+//         Console.WriteLine("You selected Pediatrics department");
+//         break;
+//     default:
+//         Console.WriteLine("Invalid department selection");
+//         break;
+// }
+
+Console.WriteLine("Enter a number: ");
+int multiplicationNumber = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine("Multiplication table for your entered number:");
+for (int i = 1; i <= 10; i++)
 {
-    case 1:
-        Console.WriteLine("You selected Cardiology department");
-        break;
-    case 2:
-        Console.WriteLine("You selected Neurology department");
-        break;
-    case 3:
-        Console.WriteLine("You selected Orthopedics department");
-        break;
-    case 4:
-        Console.WriteLine("You selected Dermatology department");
-        break;
-    case 5:
-        Console.WriteLine("You selected Pediatrics department");
-        break;
-    default:
-        Console.WriteLine("Invalid department selection");
-        break;
+    Console.WriteLine($"{multiplicationNumber} x {i} = {(multiplicationNumber * i)}");
 }
