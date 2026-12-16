@@ -269,24 +269,40 @@
 // Console.WriteLine($"Total Doctors: {doctors.Length}");
 
 // =================== Break and Continue =====================
-string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
+// string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
 
-Console.WriteLine("=========== Available Doctors ===========");
-foreach (string doctor in doctors)
+// Console.WriteLine("=========== Available Doctors ===========");
+// foreach (string doctor in doctors)
+// {
+//     if (doctor == "Dr. Kumar")
+//     {
+//         continue;
+//     }
+//     Console.WriteLine(doctor);
+// }
+
+// foreach (string doctor in doctors)
+// {
+//     if (doctor == "Dr. Deshmukh")
+//     {
+//         Console.WriteLine($"Searching for {doctor}");
+//         Console.WriteLine($"Doctor Found: {doctor}");
+//         break;
+//     }
+// }
+
+void DisplayWelcomeMessage()
 {
-    if (doctor == "Dr. Kumar")
-    {
-        continue;
-    }
-    Console.WriteLine(doctor);
+    Console.WriteLine("Welcome to Healthcare Appointment System");
 }
 
-foreach (string doctor in doctors)
+DisplayWelcomeMessage();
+DisplayWelcomeMessage();
+DisplayWelcomeMessage();
+
+void DisplayThankYouMessage()
 {
-    if (doctor == "Dr. Deshmukh")
-    {
-        Console.WriteLine($"Searching for {doctor}");
-        Console.WriteLine($"Doctor Found: {doctor}");
-        break;
-    }
+    Console.WriteLine("Thank you for using Healthcare Appointment System");
 }
+
+DisplayThankYouMessage();
