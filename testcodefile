@@ -217,13 +217,41 @@
 //     Console.WriteLine($"{multiplicationNumber} x {i} = {(multiplicationNumber * i)}");
 // }
 
-Console.WriteLine("Enter a number: ");
-int sumOfNumber = Convert.ToInt32(Console.ReadLine());
-int totalNumbers = 0;
-int i = 1;
-while (i <= sumOfNumber)
+// Console.WriteLine("Enter a number: ");
+// int sumOfNumber = Convert.ToInt32(Console.ReadLine());
+// int totalNumbers = 0;
+// int i = 1;
+// while (i <= sumOfNumber)
+// {
+//     totalNumbers = totalNumbers + i;
+//     i++;
+// }
+// Console.WriteLine($"Sum of Numbers from {i - sumOfNumber} to {sumOfNumber} : {totalNumbers}");
+
+int choice;
+
+do
 {
-    totalNumbers = totalNumbers + i;
-    i++;
-}
-Console.WriteLine($"Sum of Numbers from {i - sumOfNumber} to {sumOfNumber} : {totalNumbers}");
+    Console.WriteLine("============= Healthcare Appointment System ================");
+    Console.WriteLine("1. Book Appointment");
+    Console.WriteLine("2. View Appoinment");
+    Console.WriteLine("3. Cancel Appointment");
+    Console.WriteLine("4. Exit");
+    Console.WriteLine("Enter your choice: ");
+    choice = Convert.ToInt32(Console.ReadLine());
+    switch (choice)
+    {
+        case 1:
+            Console.WriteLine("Appointment Booking Selected");
+            break;
+        case 2:
+            Console.WriteLine("Your appointment has been scheduled successfully");
+            break;
+        case 3:
+            Console.WriteLine("Your appointment has been cancelled successfully");
+            break;
+        case 4:
+            Console.WriteLine("Thank you for using the system");
+            break;
+    }
+} while (choice != 4);
