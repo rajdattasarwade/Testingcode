@@ -228,30 +228,42 @@
 // }
 // Console.WriteLine($"Sum of Numbers from {i - sumOfNumber} to {sumOfNumber} : {totalNumbers}");
 
-int choice;
+// int choice;
 
-do
+// do
+// {
+//     Console.WriteLine("============= Healthcare Appointment System ================");
+//     Console.WriteLine("1. Book Appointment");
+//     Console.WriteLine("2. View Appoinment");
+//     Console.WriteLine("3. Cancel Appointment");
+//     Console.WriteLine("4. Exit");
+//     Console.WriteLine("Enter your choice: ");
+//     choice = Convert.ToInt32(Console.ReadLine());
+//     switch (choice)
+//     {
+//         case 1:
+//             Console.WriteLine("Appointment Booking Selected");
+//             break;
+//         case 2:
+//             Console.WriteLine("View Appointment selected");
+//             break;
+//         case 3:
+//             Console.WriteLine("Cancelled Appointment selected");
+//             break;
+//         case 4:
+//             Console.WriteLine("Thank you for using the system");
+//             break;
+//         default:
+//             Console.WriteLine("Invalid choice. Please select between 1 and 4.");
+//             break;
+//     }
+// } while (choice != 4);
+
+string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
+
+Console.WriteLine("=========== Available Doctors ===========");
+foreach (string doctor in doctors)
 {
-    Console.WriteLine("============= Healthcare Appointment System ================");
-    Console.WriteLine("1. Book Appointment");
-    Console.WriteLine("2. View Appoinment");
-    Console.WriteLine("3. Cancel Appointment");
-    Console.WriteLine("4. Exit");
-    Console.WriteLine("Enter your choice: ");
-    choice = Convert.ToInt32(Console.ReadLine());
-    switch (choice)
-    {
-        case 1:
-            Console.WriteLine("Appointment Booking Selected");
-            break;
-        case 2:
-            Console.WriteLine("Your appointment has been scheduled successfully");
-            break;
-        case 3:
-            Console.WriteLine("Your appointment has been cancelled successfully");
-            break;
-        case 4:
-            Console.WriteLine("Thank you for using the system");
-            break;
-    }
-} while (choice != 4);
+    Console.WriteLine(doctor);
+}
+Console.WriteLine($"Total Doctors: {doctors.Length}");
