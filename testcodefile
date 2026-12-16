@@ -259,11 +259,34 @@
 //     }
 // } while (choice != 4);
 
+// string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
+
+// Console.WriteLine("=========== Available Doctors ===========");
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+// Console.WriteLine($"Total Doctors: {doctors.Length}");
+
+// =================== Break and Continue =====================
 string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
 
 Console.WriteLine("=========== Available Doctors ===========");
 foreach (string doctor in doctors)
 {
+    if (doctor == "Dr. Kumar")
+    {
+        continue;
+    }
     Console.WriteLine(doctor);
 }
-Console.WriteLine($"Total Doctors: {doctors.Length}");
+
+foreach (string doctor in doctors)
+{
+    if (doctor == "Dr. Deshmukh")
+    {
+        Console.WriteLine($"Searching for {doctor}");
+        Console.WriteLine($"Doctor Found: {doctor}");
+        break;
+    }
+}
