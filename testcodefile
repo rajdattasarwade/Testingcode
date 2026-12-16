@@ -307,20 +307,35 @@
 
 // DisplayThankYouMessage();
 
-void DisplayDoctorDetails(
-    string doctorName,
-    string specialization,
-    int experience,
-    bool isAvailable
-)
+// void DisplayDoctorDetails(
+//     string doctorName,
+//     string specialization,
+//     int experience,
+//     bool isAvailable
+// )
+// {
+//     Console.WriteLine("========== Doctor Details ==========");
+//     Console.WriteLine($"Doctor name: {doctorName}");
+//     Console.WriteLine($"Specialization: {specialization}");
+//     Console.WriteLine($"Year of Experience: {experience} years");
+//     Console.WriteLine($"Availability: {isAvailable}");
+// }
+
+// DisplayDoctorDetails("Dr. Sharma", "Cardiology", 15, true);
+// DisplayDoctorDetails("Dr. Patil", "Neurology", 10, false);
+// DisplayDoctorDetails("Dr. Kumar", "Orthopedics", 8, true);
+
+decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
 {
-    Console.WriteLine("========== Doctor Details ==========");
-    Console.WriteLine($"Doctor name: {doctorName}");
-    Console.WriteLine($"Specialization: {specialization}");
-    Console.WriteLine($"Year of Experience: {experience} years");
-    Console.WriteLine($"Availability: {isAvailable}");
+    return consultationFee + serviceCharge;
 }
 
-DisplayDoctorDetails("Dr. Sharma", "Cardiology", 15, true);
-DisplayDoctorDetails("Dr. Patil", "Neurology", 10, false);
-DisplayDoctorDetails("Dr. Kumar", "Orthopedics", 8, true);
+Console.WriteLine("Enter consultation fee: ");
+decimal conFee = Convert.ToDecimal(Console.ReadLine());
+
+Console.WriteLine("Enter service charge: ");
+decimal serCharge = Convert.ToDecimal(Console.ReadLine());
+
+decimal totalFee = CalculateAppointmentFee(conFee, serCharge);
+
+Console.WriteLine($"Total Appointment Fee: {totalFee}");
