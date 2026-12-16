@@ -291,18 +291,36 @@
 //     }
 // }
 
-void DisplayWelcomeMessage()
+// void DisplayWelcomeMessage()
+// {
+//     Console.WriteLine("Welcome to Healthcare Appointment System");
+// }
+
+// DisplayWelcomeMessage();
+// DisplayWelcomeMessage();
+// DisplayWelcomeMessage();
+
+// void DisplayThankYouMessage()
+// {
+//     Console.WriteLine("Thank you for using Healthcare Appointment System");
+// }
+
+// DisplayThankYouMessage();
+
+void DisplayDoctorDetails(
+    string doctorName,
+    string specialization,
+    int experience,
+    bool isAvailable
+)
 {
-    Console.WriteLine("Welcome to Healthcare Appointment System");
+    Console.WriteLine("========== Doctor Details ==========");
+    Console.WriteLine($"Doctor name: {doctorName}");
+    Console.WriteLine($"Specialization: {specialization}");
+    Console.WriteLine($"Year of Experience: {experience} years");
+    Console.WriteLine($"Availability: {isAvailable}");
 }
 
-DisplayWelcomeMessage();
-DisplayWelcomeMessage();
-DisplayWelcomeMessage();
-
-void DisplayThankYouMessage()
-{
-    Console.WriteLine("Thank you for using Healthcare Appointment System");
-}
-
-DisplayThankYouMessage();
+DisplayDoctorDetails("Dr. Sharma", "Cardiology", 15, true);
+DisplayDoctorDetails("Dr. Patil", "Neurology", 10, false);
+DisplayDoctorDetails("Dr. Kumar", "Orthopedics", 8, true);
