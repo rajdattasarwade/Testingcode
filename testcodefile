@@ -342,36 +342,46 @@
 
 // ================== Method Overloading ==================
 
-Console.WriteLine("Enter consultation fee: ");
-decimal conFee = Convert.ToDecimal(Console.ReadLine());
+using System;
 
-Console.WriteLine("Enter service charge: ");
-decimal serCharge = Convert.ToDecimal(Console.ReadLine());
-
-Console.WriteLine("Enter emergency charge: ");
-decimal emergencyCharge = Convert.ToDecimal(Console.ReadLine());
-
-decimal CalculateAppointmentFee(decimal consultationFee)
+class Program
 {
-    return consultationFee;
-}
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Enter consultation fee: ");
+        decimal conFee = Convert.ToDecimal(Console.ReadLine());
 
-decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
-{
-    return consultationFee + serviceCharge;
-}
+        Console.WriteLine("Enter service charge: ");
+        decimal serCharge = Convert.ToDecimal(Console.ReadLine());
 
-decimal CalculateAppointmentFee(
-    decimal consultationFee,
-    decimal serviceCharge,
-    decimal emergencyCharge
-)
-{
-    return consultationFee + serviceCharge + emergencyCharge;
-}
+        Console.WriteLine("Enter emergency charge: ");
+        decimal emergencyCharge = Convert.ToDecimal(Console.ReadLine());
 
-Console.WriteLine($"Basic Appointment Fee: {CalculateAppointmentFee(conFee)}");
-Console.WriteLine($"Stamdard Appointment Fee: {CalculateAppointmentFee(conFee, serCharge)}");
-Console.WriteLine(
-    $"Emergency Appointment Fee: {CalculateAppointmentFee(conFee, serCharge, emergencyCharge)}"
-);
+        Console.WriteLine($"Basic Appointment Fee: {CalculateAppointmentFee(conFee)}");
+        Console.WriteLine(
+            $"Stamdard Appointment Fee: {CalculateAppointmentFee(conFee, serCharge)}"
+        );
+        Console.WriteLine(
+            $"Emergency Appointment Fee: {CalculateAppointmentFee(conFee, serCharge, emergencyCharge)}"
+        );
+    }
+
+    static decimal CalculateAppointmentFee(decimal consultationFee)
+    {
+        return consultationFee;
+    }
+
+    static decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
+    {
+        return consultationFee + serviceCharge;
+    }
+
+    static decimal CalculateAppointmentFee(
+        decimal consultationFee,
+        decimal serviceCharge,
+        decimal emergencyCharge
+    )
+    {
+        return consultationFee + serviceCharge + emergencyCharge;
+    }
+}
