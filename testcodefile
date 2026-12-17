@@ -325,10 +325,22 @@
 // DisplayDoctorDetails("Dr. Patil", "Neurology", 10, false);
 // DisplayDoctorDetails("Dr. Kumar", "Orthopedics", 8, true);
 
-decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
-{
-    return consultationFee + serviceCharge;
-}
+// decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
+// {
+//     return consultationFee + serviceCharge;
+// }
+
+// Console.WriteLine("Enter consultation fee: ");
+// decimal conFee = Convert.ToDecimal(Console.ReadLine());
+
+// Console.WriteLine("Enter service charge: ");
+// decimal serCharge = Convert.ToDecimal(Console.ReadLine());
+
+// decimal totalFee = CalculateAppointmentFee(conFee, serCharge);
+
+// Console.WriteLine($"Total Appointment Fee: {totalFee}");
+
+// ================== Method Overloading ==================
 
 Console.WriteLine("Enter consultation fee: ");
 decimal conFee = Convert.ToDecimal(Console.ReadLine());
@@ -336,6 +348,30 @@ decimal conFee = Convert.ToDecimal(Console.ReadLine());
 Console.WriteLine("Enter service charge: ");
 decimal serCharge = Convert.ToDecimal(Console.ReadLine());
 
-decimal totalFee = CalculateAppointmentFee(conFee, serCharge);
+Console.WriteLine("Enter emergency charge: ");
+decimal emergencyCharge = Convert.ToDecimal(Console.ReadLine());
 
-Console.WriteLine($"Total Appointment Fee: {totalFee}");
+decimal CalculateAppointmentFee(decimal consultationFee)
+{
+    return consultationFee;
+}
+
+decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
+{
+    return consultationFee + serviceCharge;
+}
+
+decimal CalculateAppointmentFee(
+    decimal consultationFee,
+    decimal serviceCharge,
+    decimal emergencyCharge
+)
+{
+    return consultationFee + serviceCharge + emergencyCharge;
+}
+
+Console.WriteLine($"Basic Appointment Fee: {CalculateAppointmentFee(conFee)}");
+Console.WriteLine($"Stamdard Appointment Fee: {CalculateAppointmentFee(conFee, serCharge)}");
+Console.WriteLine(
+    $"Emergency Appointment Fee: {CalculateAppointmentFee(conFee, serCharge, emergencyCharge)}"
+);
