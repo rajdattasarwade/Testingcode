@@ -439,28 +439,55 @@
 // }
 // Console.WriteLine($"Total Registered Patients: {patients}");
 
-Console.WriteLine("How many patients do you want to register?");
+// Console.WriteLine("Enter details of 5 doctors?");
 
-List<string> doctors = new();
+// List<string> doctors = new();
 
-for (int i = 0; i < 5; i++)
+// for (int i = 0; i < 5; i++)
+// {
+//     Console.WriteLine($"Enter patient {i + 1}");
+//     doctors.Add(Console.ReadLine() ?? "");
+// }
+
+// Console.WriteLine("======= Original Doctor List ========");
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+// bool isRemoved = doctors.Remove("Dr. Kumar");
+// if (isRemoved)
+// {
+//     Console.WriteLine("Dr. Kumar removed successfully");
+// }
+// else
+// {
+//     Console.WriteLine("Dr. Kumar not found");
+// }
+
+// Console.WriteLine($"Dr. Patil exists: {doctors.Contains("Dr. Patil")}");
+// Console.WriteLine("======= Updated Doctor List ========");
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+// Console.WriteLine($"Total Doctors: {doctors.Count}");
+
+List<string> doctors = new() { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta" };
+
+doctors.Insert(1, "Dr. Joshi");
+doctors.RemoveAt(3);
+int indexDoc = doctors.IndexOf("Dr. Mehta");
+if (doctors.Contains("Dr. Kumar"))
 {
-    Console.WriteLine($"Enter patient {i + 1}");
-    doctors.Add(Console.ReadLine() ?? "");
+    Console.WriteLine("Dr. Kumar found");
 }
-
-Console.WriteLine("======= Original Doctor List ========");
-foreach (string doctor in doctors)
+else
 {
-    Console.WriteLine(doctor);
+    Console.WriteLine("Dr. Kumar not found");
 }
-doctors.Remove("Dr. Kumar");
-Console.WriteLine("Dr. Kumar removed successfully");
-
-Console.WriteLine($"Dr. Patil exists: {doctors.Contains("Dr. Patil")}");
 Console.WriteLine("======= Updated Doctor List ========");
 foreach (string doctor in doctors)
 {
     Console.WriteLine(doctor);
 }
-Console.WriteLine($"Total Doctors: {doctors.Count()}");
+Console.WriteLine($"Total Doctors: {doctors.Count}");
