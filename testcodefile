@@ -472,22 +472,54 @@
 // }
 // Console.WriteLine($"Total Doctors: {doctors.Count}");
 
-List<string> doctors = new() { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta" };
+// List<string> doctors = new() { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta" };
 
-doctors.Insert(1, "Dr. Joshi");
-doctors.RemoveAt(3);
-int indexDoc = doctors.IndexOf("Dr. Mehta");
-if (doctors.Contains("Dr. Kumar"))
+// doctors.Insert(1, "Dr. Joshi");
+// doctors.RemoveAt(3);
+// int indexDoc = doctors.IndexOf("Dr. Mehta");
+// Console.WriteLine($"Dr. Mehta found at index: {indexDoc}");
+// if (doctors.Contains("Dr. Kumar"))
+// {
+//     Console.WriteLine("Dr. Kumar found");
+// }
+// else
+// {
+//     Console.WriteLine("Dr. Kumar not found");
+// }
+// Console.WriteLine("======= Updated Doctor List ========");
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+// Console.WriteLine($"Total Doctors: {doctors.Count}");
+
+List<string> doctors = new()
 {
-    Console.WriteLine("Dr. Kumar found");
-}
-else
-{
-    Console.WriteLine("Dr. Kumar not found");
-}
-Console.WriteLine("======= Updated Doctor List ========");
+    "Dr. Sharma",
+    "Dr. Patil",
+    "Dr. Kumar",
+    "Dr. Mehta",
+    "Dr. Deshmukh",
+};
+
+Console.WriteLine("======= Original Doctor List ========");
 foreach (string doctor in doctors)
 {
     Console.WriteLine(doctor);
 }
+
+Console.WriteLine("======= Alphabetically Sorted Doctors ========");
+doctors.Sort();
+foreach (string doctor in doctors)
+{
+    Console.WriteLine(doctor);
+}
+
+Console.WriteLine("======= Reverse Alphabetically Order ========");
+doctors.Reverse();
+foreach (string doctor in doctors)
+{
+    Console.WriteLine(doctor);
+}
+
 Console.WriteLine($"Total Doctors: {doctors.Count}");
