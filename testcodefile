@@ -420,21 +420,47 @@
 
 // Console.WriteLine($"Total Doctors: {doctors.Length}");
 
+// Console.WriteLine("How many patients do you want to register?");
+
+// int patients = Convert.ToInt32(Console.ReadLine());
+
+// string[] patientsArr = new String[patients];
+
+// for (int i = 0; i < patients; i++)
+// {
+//     Console.WriteLine($"Enter patient {i + 1}");
+//     patientsArr[i] = Console.ReadLine() ?? "";
+// }
+
+// Console.WriteLine("======= Registered Patients ========");
+// foreach (string patient in patientsArr)
+// {
+//     Console.WriteLine(patient);
+// }
+// Console.WriteLine($"Total Registered Patients: {patients}");
+
 Console.WriteLine("How many patients do you want to register?");
 
-int patients = Convert.ToInt32(Console.ReadLine());
+List<string> doctors = new();
 
-string[] patientsArr = new String[patients];
-
-for (int i = 0; i < patients; i++)
+for (int i = 0; i < 5; i++)
 {
     Console.WriteLine($"Enter patient {i + 1}");
-    patientsArr[i] = Console.ReadLine();
+    doctors.Add(Console.ReadLine() ?? "");
 }
 
-Console.WriteLine("======= Registered Patients ========");
-foreach (string patient in patientsArr)
+Console.WriteLine("======= Original Doctor List ========");
+foreach (string doctor in doctors)
 {
-    Console.WriteLine(patient);
+    Console.WriteLine(doctor);
 }
-Console.WriteLine($"Total Registered Patients: {patients}");
+doctors.Remove("Dr. Kumar");
+Console.WriteLine("Dr. Kumar removed successfully");
+
+Console.WriteLine($"Dr. Patil exists: {doctors.Contains("Dr. Patil")}");
+Console.WriteLine("======= Updated Doctor List ========");
+foreach (string doctor in doctors)
+{
+    Console.WriteLine(doctor);
+}
+Console.WriteLine($"Total Doctors: {doctors.Count()}");
