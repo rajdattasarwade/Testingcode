@@ -407,15 +407,34 @@
 
 // }
 
-string[] doctors = { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta", "Dr. Deshmukh" };
+// string[] doctors = { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta", "Dr. Deshmukh" };
 
-Console.WriteLine($"First Doctor: {doctors[0]}");
-Console.WriteLine($"Last Doctor: {doctors[doctors.Length - 1]}");
-doctors[2] = "Dr. Joshi";
-Console.WriteLine("Updated Doctor List:");
-foreach (string doctor in doctors)
+// Console.WriteLine($"First Doctor: {doctors[0]}");
+// Console.WriteLine($"Last Doctor: {doctors[doctors.Length - 1]}");
+// doctors[2] = "Dr. Joshi";
+// Console.WriteLine("Updated Doctor List:");
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+
+// Console.WriteLine($"Total Doctors: {doctors.Length}");
+
+Console.WriteLine("How many patients do you want to register?");
+
+int patients = Convert.ToInt32(Console.ReadLine());
+
+string[] patientsArr = new String[patients];
+
+for (int i = 0; i < patients; i++)
 {
-    Console.WriteLine(doctor);
+    Console.WriteLine($"Enter patient {i + 1}");
+    patientsArr[i] = Console.ReadLine();
 }
 
-Console.WriteLine($"Total Doctors: {doctors.Length}");
+Console.WriteLine("======= Registered Patients ========");
+foreach (string patient in patientsArr)
+{
+    Console.WriteLine(patient);
+}
+Console.WriteLine($"Total Registered Patients: {patients}");
