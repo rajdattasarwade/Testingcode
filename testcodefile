@@ -558,28 +558,53 @@
 // }
 
 // ================== Healthcare Consultation Fee Calculator =======================
-try
+// try
+// {
+//     Console.WriteLine("Enter total consultation fee: ");
+//     int consultationFee = Convert.ToInt32(Console.ReadLine());
+//     Console.WriteLine("Enter number of patients: ");
+//     int noOfPatients = Convert.ToInt32(Console.ReadLine());
+//     int conFeePerPatient = consultationFee / noOfPatients;
+//     Console.WriteLine($"Consultation Fee Per Patient: {conFeePerPatient}");
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("Please enter valid numbers.");
+// }
+// catch (DivideByZeroException)
+// {
+//     Console.WriteLine("Cannot divide by zero.");
+// }
+// catch (OverflowException)
+// {
+//     Console.WriteLine("Number is too large or too small.");
+// }
+// finally
+// {
+//     Console.WriteLine("Calculation process completed");
+// }
+
+// ================== Healthcare Patient Age Validation =======================
+
+Console.WriteLine("Enter patient's age");
+string? input = Console.ReadLine();
+bool isValidAge = int.TryParse(input, out int age);
+if (isValidAge)
 {
-    Console.WriteLine("Enter total consultation fee: ");
-    int consultationFee = Convert.ToInt32(Console.ReadLine());
-    Console.WriteLine("Enter number of patients: ");
-    int noOfPatients = Convert.ToInt32(Console.ReadLine());
-    int conFeePerPatient = consultationFee / noOfPatients;
-    Console.WriteLine($"Consultation Fee Per Patient: {conFeePerPatient}");
+    if (age >= 18)
+    {
+        Console.WriteLine("Patient is an adult");
+    }
+    else if (age < 0)
+    {
+        Console.WriteLine("Age cannot be negative");
+    }
+    else
+    {
+        Console.WriteLine("Patient is a minor");
+    }
 }
-catch (FormatException)
+else
 {
-    Console.WriteLine("Please enter valid numbers.");
-}
-catch (DivideByZeroException)
-{
-    Console.WriteLine("Cannot divide by zero.");
-}
-catch (OverflowException)
-{
-    Console.WriteLine("Number is too large or too small.");
-}
-finally
-{
-    Console.WriteLine("Calculation process completed");
+    Console.WriteLine("Please enter a valid age.");
 }
