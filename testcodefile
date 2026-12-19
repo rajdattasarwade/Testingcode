@@ -524,13 +524,35 @@
 
 // Console.WriteLine($"Total Doctors: {doctors.Count}");
 
+// try
+// {
+//     Console.WriteLine("Enter your age");
+//     int age = Convert.ToInt32(Console.ReadLine());
+//     Console.WriteLine($"Your age is {age}");
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("Invalid input. Please enter a valid age.");
+// }
+
 try
 {
-    Console.WriteLine("Enter your age");
+    Console.WriteLine("Enter patient's age");
     int age = Convert.ToInt32(Console.ReadLine());
-    Console.WriteLine($"Your age is {age}");
+    if (age >= 18)
+    {
+        Console.WriteLine("Patient is an adult");
+    }
+    else
+    {
+        Console.WriteLine("Patient is minor");
+    }
 }
 catch (FormatException)
 {
     Console.WriteLine("Invalid input. Please enter a valid age.");
+}
+finally
+{
+    Console.WriteLine("Patient age verification completed");
 }
