@@ -535,24 +535,51 @@
 //     Console.WriteLine("Invalid input. Please enter a valid age.");
 // }
 
+// try
+// {
+//     Console.WriteLine("Enter patient's age");
+//     int age = Convert.ToInt32(Console.ReadLine());
+//     if (age >= 18)
+//     {
+//         Console.WriteLine("Patient is an adult");
+//     }
+//     else
+//     {
+//         Console.WriteLine("Patient is minor");
+//     }
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("Invalid input. Please enter a valid age.");
+// }
+// finally
+// {
+//     Console.WriteLine("Patient age verification completed");
+// }
+
+// ================== Healthcare Consultation Fee Calculator =======================
 try
 {
-    Console.WriteLine("Enter patient's age");
-    int age = Convert.ToInt32(Console.ReadLine());
-    if (age >= 18)
-    {
-        Console.WriteLine("Patient is an adult");
-    }
-    else
-    {
-        Console.WriteLine("Patient is minor");
-    }
+    Console.WriteLine("Enter total consultation fee: ");
+    int consultationFee = Convert.ToInt32(Console.ReadLine());
+    Console.WriteLine("Enter number of patients: ");
+    int noOfPatients = Convert.ToInt32(Console.ReadLine());
+    int conFeePerPatient = consultationFee / noOfPatients;
+    Console.WriteLine($"Consultation Fee Per Patient: {conFeePerPatient}");
 }
 catch (FormatException)
 {
-    Console.WriteLine("Invalid input. Please enter a valid age.");
+    Console.WriteLine("Please enter valid numbers.");
+}
+catch (DivideByZeroException)
+{
+    Console.WriteLine("Cannot divide by zero.");
+}
+catch (OverflowException)
+{
+    Console.WriteLine("Number is too large or too small.");
 }
 finally
 {
-    Console.WriteLine("Patient age verification completed");
+    Console.WriteLine("Calculation process completed");
 }
