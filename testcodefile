@@ -493,33 +493,44 @@
 // }
 // Console.WriteLine($"Total Doctors: {doctors.Count}");
 
-List<string> doctors = new()
-{
-    "Dr. Sharma",
-    "Dr. Patil",
-    "Dr. Kumar",
-    "Dr. Mehta",
-    "Dr. Deshmukh",
-};
+// List<string> doctors = new()
+// {
+//     "Dr. Sharma",
+//     "Dr. Patil",
+//     "Dr. Kumar",
+//     "Dr. Mehta",
+//     "Dr. Deshmukh",
+// };
 
-Console.WriteLine("======= Original Doctor List ========");
-foreach (string doctor in doctors)
+// Console.WriteLine("======= Original Doctor List ========");
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+
+// Console.WriteLine("======= Alphabetically Sorted Doctors ========");
+// doctors.Sort();
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+
+// Console.WriteLine("======= Reverse Alphabetically Order ========");
+// doctors.Reverse();
+// foreach (string doctor in doctors)
+// {
+//     Console.WriteLine(doctor);
+// }
+
+// Console.WriteLine($"Total Doctors: {doctors.Count}");
+
+try
 {
-    Console.WriteLine(doctor);
+    Console.WriteLine("Enter your age");
+    int age = Convert.ToInt32(Console.ReadLine());
+    Console.WriteLine($"Your age is {age}");
 }
-
-Console.WriteLine("======= Alphabetically Sorted Doctors ========");
-doctors.Sort();
-foreach (string doctor in doctors)
+catch (FormatException)
 {
-    Console.WriteLine(doctor);
+    Console.WriteLine("Invalid input. Please enter a valid age.");
 }
-
-Console.WriteLine("======= Reverse Alphabetically Order ========");
-doctors.Reverse();
-foreach (string doctor in doctors)
-{
-    Console.WriteLine(doctor);
-}
-
-Console.WriteLine($"Total Doctors: {doctors.Count}");
