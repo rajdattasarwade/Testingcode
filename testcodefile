@@ -586,25 +586,67 @@
 
 // ================== Healthcare Patient Age Validation =======================
 
-Console.WriteLine("Enter patient's age");
-string? input = Console.ReadLine();
-bool isValidAge = int.TryParse(input, out int age);
-if (isValidAge)
+// Console.WriteLine("Enter patient's age");
+// string? input = Console.ReadLine();
+// bool isValidAge = int.TryParse(input, out int age);
+// if (isValidAge)
+// {
+//     if (age >= 18)
+//     {
+//         Console.WriteLine("Patient is an adult");
+//     }
+//     else if (age < 0)
+//     {
+//         Console.WriteLine("Age cannot be negative");
+//     }
+//     else
+//     {
+//         Console.WriteLine("Patient is a minor");
+//     }
+// }
+// else
+// {
+//     Console.WriteLine("Please enter a valid age.");
+// }
+
+// ======================== OOPS ===========================
+
+class Doctor
 {
-    if (age >= 18)
-    {
-        Console.WriteLine("Patient is an adult");
-    }
-    else if (age < 0)
-    {
-        Console.WriteLine("Age cannot be negative");
-    }
-    else
-    {
-        Console.WriteLine("Patient is a minor");
-    }
+    public string Name { get; set; } = "";
+    public string Specialization { get; set; } = "";
+    public int Experience { get; set; }
+    public bool IsAvailable { get; set; }
 }
-else
+
+class Program
 {
-    Console.WriteLine("Please enter a valid age.");
+    static void Main(string[] args)
+    {
+        Doctor doctor1 = new Doctor();
+
+        doctor1.Name = "Rajdatta";
+        doctor1.Specialization = "Orthopedics";
+        doctor1.Experience = 18;
+        doctor1.IsAvailable = true;
+
+        Doctor doctor2 = new Doctor();
+
+        doctor2.Name = "Amol";
+        doctor2.Specialization = "Orthopedics";
+        doctor2.Experience = 19;
+        doctor2.IsAvailable = true;
+
+        Console.WriteLine("=============== Doctor1 Details ==================");
+        Console.WriteLine($"Doctor Name: {doctor1.Name}");
+        Console.WriteLine($"Doctor Specialization: {doctor1.Specialization}");
+        Console.WriteLine($"Doctor Experience: {doctor1.Experience}");
+        Console.WriteLine($"Doctor is available: {doctor1.IsAvailable}");
+
+        Console.WriteLine("=============== Doctor1 Details ==================");
+        Console.WriteLine($"Doctor Name: {doctor2.Name}");
+        Console.WriteLine($"Doctor Specialization: {doctor2.Specialization}");
+        Console.WriteLine($"Doctor Experience: {doctor2.Experience}");
+        Console.WriteLine($"Doctor is available: {doctor2.IsAvailable}");
+    }
 }
