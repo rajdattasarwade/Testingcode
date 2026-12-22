@@ -835,6 +835,7 @@ class Program
         Console.WriteLine("============= Patient 2 ==============");
         Console.WriteLine($"Patient Name: {pat2.Name}");
         Console.WriteLine($"Medical History: {pat2.GetMedicalHistory()}");
+        pat1.UpdateMedicalHistory("");
         Console.WriteLine($"Medical history after invalid update : {pat2.GetMedicalHistory()}");
     }
 }
