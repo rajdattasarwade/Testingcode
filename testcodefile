@@ -871,7 +871,7 @@ class Patient : Person
         }
     }
 
-    public DisplayPatientDetails()
+    public void DisplayPatientDetails()
     {
         Console.WriteLine("========= Patient Details =========");
         Console.WriteLine($"Name: {Name}");
@@ -880,8 +880,14 @@ class Patient : Person
     }
 }
 
-Patient patient = new Patient();
-patient.Name = "Pathik";
-patient.SetAge(40);
-patient.UpdateMedicalHistory("Diabetes");
-patient.DisplayPatientDetails();
+class Program
+{
+    static void Main(string[] args)
+    {
+        Patient patient = new Patient();
+        patient.Name = "Pathik";
+        patient.SetAge(40);
+        patient.UpdateMedicalHistory("Diabetes");
+        patient.DisplayPatientDetails();
+    }
+}
