@@ -794,9 +794,69 @@
 // }
 
 // ================ Encapsulation ================
-class Patient
+// class Patient
+// {
+//     public string Name { get; set; }
+//     private string medicalHistory = "";
+
+//     public void UpdateMedicalHistory(string history)
+//     {
+//         if (!string.IsNullOrWhiteSpace(history))
+//         {
+//             medicalHistory = history;
+//         }
+//         else
+//         {
+//             Console.WriteLine("Medical history cannot be empty");
+//         }
+//     }
+
+//     public string GetMedicalHistory()
+//     {
+//         return medicalHistory;
+//     }
+// }
+
+// class Program
+// {
+//     static void Main(string[] args)
+//     {
+//         Patient pat1 = new Patient();
+//         pat1.Name = "Pathik";
+//         pat1.UpdateMedicalHistory("Diabeties");
+//         Patient pat2 = new Patient();
+//         pat2.Name = "Amol";
+
+//         Console.WriteLine("============= Patient 1 ==============");
+//         Console.WriteLine($"Patient Name: {pat1.Name}");
+//         Console.WriteLine($"Medical History: {pat1.GetMedicalHistory()}");
+//         Console.WriteLine($"Medical history after invalid update : {pat1.GetMedicalHistory()}");
+
+//         Console.WriteLine("============= Patient 2 ==============");
+//         Console.WriteLine($"Patient Name: {pat2.Name}");
+//         Console.WriteLine($"Medical History: {pat2.GetMedicalHistory()}");
+//         pat2.UpdateMedicalHistory("");
+//         Console.WriteLine($"Medical history after invalid update : {pat2.GetMedicalHistory()}");
+//     }
+// }
+
+// =============== Access Modifiers ===================
+class Person
 {
-    public string Name { get; set; }
+    public string Name { get; set; } = "";
+    protected int age;
+
+    public void SetAge(int value)
+    {
+        if (value >= 0)
+        {
+            age = value;
+        }
+    }
+}
+
+class Patient : Person
+{
     private string medicalHistory = "";
 
     public void UpdateMedicalHistory(string history)
@@ -811,31 +871,17 @@ class Patient
         }
     }
 
-    public string GetMedicalHistory()
+    public DisplayPatientDetails()
     {
-        return medicalHistory;
+        Console.WriteLine("========= Patient Details =========");
+        Console.WriteLine($"Name: {Name}");
+        Console.WriteLine($"Age: {age}");
+        Console.WriteLine($"Medical History: {medicalHistory}");
     }
 }
 
-class Program
-{
-    static void Main(string[] args)
-    {
-        Patient pat1 = new Patient();
-        pat1.Name = "Pathik";
-        pat1.UpdateMedicalHistory("Diabeties");
-        Patient pat2 = new Patient();
-        pat2.Name = "Amol";
-
-        Console.WriteLine("============= Patient 1 ==============");
-        Console.WriteLine($"Patient Name: {pat1.Name}");
-        Console.WriteLine($"Medical History: {pat1.GetMedicalHistory()}");
-        Console.WriteLine($"Medical history after invalid update : {pat1.GetMedicalHistory()}");
-
-        Console.WriteLine("============= Patient 2 ==============");
-        Console.WriteLine($"Patient Name: {pat2.Name}");
-        Console.WriteLine($"Medical History: {pat2.GetMedicalHistory()}");
-        pat1.UpdateMedicalHistory("");
-        Console.WriteLine($"Medical history after invalid update : {pat2.GetMedicalHistory()}");
-    }
-}
+Patient patient = new Patient();
+patient.Name = "Pathik";
+patient.SetAge(40);
+patient.UpdateMedicalHistory("Diabetes");
+patient.DisplayPatientDetails();
