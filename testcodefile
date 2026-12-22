@@ -694,12 +694,67 @@
 //     }
 // }
 
+// =================== Constructors ===============================
+// class Doctors
+// {
+//     public string Name { get; set; } = "";
+//     public string Specialization { get; set; }
+//     public int Experience { get; set; }
+//     public bool IsAvailable { get; set; }
+
+//     public Doctors(string name, string specialization, int experience, bool isAvailable)
+//     {
+//         Name = name;
+//         Specialization = specialization;
+//         Experience = experience;
+//         IsAvailable = isAvailable;
+//     }
+// }
+
+// class Program
+// {
+//     static void Main(string[] args)
+//     {
+//         Doctors doctor1 = new Doctors("Rajdatta", "Orthopedics", 15, true);
+//         Doctors doctor2 = new Doctors("Amol", "Pediatrics", 12, true);
+
+//         Console.WriteLine("============= Doctor1 ==============");
+//         Console.WriteLine($"Doctor Name: {doctor1.Name}");
+//         Console.WriteLine($"Specialization: {doctor1.Specialization}");
+//         Console.WriteLine($"Experience: {doctor1.Experience}");
+//         Console.WriteLine($"Available: {doctor1.IsAvailable}");
+
+//         Console.WriteLine("============= Doctor2 ==============");
+//         Console.WriteLine($"Doctor Name: {doctor2.Name}");
+//         Console.WriteLine($"Specialization: {doctor2.Specialization}");
+//         Console.WriteLine($"Experience: {doctor2.Experience}");
+//         Console.WriteLine($"Available: {doctor2.IsAvailable}");
+//     }
+// }
+
+// =================== Constructor Overloading ===================
 class Doctors
 {
     public string Name { get; set; } = "";
-    public string Specialization { get; set; }
+    public string Specialization { get; set; } = "";
     public int Experience { get; set; }
     public bool IsAvailable { get; set; }
+
+    public Doctors()
+    {
+        Name = "Unknown";
+        Specialization = "General Medicine";
+        Experience = 0;
+        IsAvailable = false;
+    }
+
+    public Doctors(string name, string specialization)
+    {
+        Name = name;
+        Specialization = specialization;
+        Experience = 0;
+        IsAvailable = false;
+    }
 
     public Doctors(string name, string specialization, int experience, bool isAvailable)
     {
@@ -714,8 +769,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        Doctors doctor1 = new Doctors("Rajdatta", "Orthopedics", 15, true);
-        Doctors doctor2 = new Doctors("Amol", "Pediatrics", 12, true);
+        Doctors doctor1 = new Doctors();
+        Doctors doctor2 = new Doctors("Rajdatta", "Orthopedics");
+        Doctors doctor3 = new Doctors("Amol", "Pediatrics", 12, true);
 
         Console.WriteLine("============= Doctor1 ==============");
         Console.WriteLine($"Doctor Name: {doctor1.Name}");
@@ -728,5 +784,11 @@ class Program
         Console.WriteLine($"Specialization: {doctor2.Specialization}");
         Console.WriteLine($"Experience: {doctor2.Experience}");
         Console.WriteLine($"Available: {doctor2.IsAvailable}");
+
+        Console.WriteLine("============= Doctor3 ==============");
+        Console.WriteLine($"Doctor Name: {doctor3.Name}");
+        Console.WriteLine($"Specialization: {doctor3.Specialization}");
+        Console.WriteLine($"Experience: {doctor3.Experience}");
+        Console.WriteLine($"Available: {doctor3.IsAvailable}");
     }
 }
