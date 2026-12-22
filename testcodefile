@@ -662,7 +662,7 @@ class Doctors
         get { return experience; }
         set
         {
-            if (value > 0)
+            if (value >= 0)
             {
                 experience = value;
             }
@@ -683,11 +683,13 @@ class Program
     {
         Doctors doctor = new Doctors();
         doctor.Name = "Rajdatta";
-        doctor.Experience = -5;
+        doctor.Experience = 15;
         doctor.IsAvailable = true;
 
         Console.WriteLine($"Doctor Name: {doctor.Name}");
         Console.WriteLine($"Experience: {doctor.Experience}");
         Console.WriteLine($"Available: {doctor.IsAvailable}");
+
+        doctor.Experience = -5;
     }
 }
