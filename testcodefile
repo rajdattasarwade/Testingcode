@@ -611,11 +611,69 @@
 
 // ======================== OOPS ===========================
 
-class Doctor
+// class Doctor
+// {
+//     public string Name { get; set; } = "";
+//     public string Specialization { get; set; } = "";
+//     public int Experience { get; set; }
+//     public bool IsAvailable { get; set; }
+// }
+
+// class Program
+// {
+//     static void Main(string[] args)
+//     {
+//         Doctor doctor1 = new Doctor();
+
+//         doctor1.Name = "Rajdatta";
+//         doctor1.Specialization = "Orthopedics";
+//         doctor1.Experience = 18;
+//         doctor1.IsAvailable = true;
+
+//         Doctor doctor2 = new Doctor();
+
+//         doctor2.Name = "Amol";
+//         doctor2.Specialization = "Orthopedics";
+//         doctor2.Experience = 19;
+//         doctor2.IsAvailable = true;
+
+//         Console.WriteLine("=============== Doctor1 Details ==================");
+//         Console.WriteLine($"Doctor Name: {doctor1.Name}");
+//         Console.WriteLine($"Doctor Specialization: {doctor1.Specialization}");
+//         Console.WriteLine($"Doctor Experience: {doctor1.Experience}");
+//         Console.WriteLine($"Doctor is available: {doctor1.IsAvailable}");
+
+//         Console.WriteLine("=============== Doctor2 Details ==================");
+//         Console.WriteLine($"Doctor Name: {doctor2.Name}");
+//         Console.WriteLine($"Doctor Specialization: {doctor2.Specialization}");
+//         Console.WriteLine($"Doctor Experience: {doctor2.Experience}");
+//         Console.WriteLine($"Doctor is available: {doctor2.IsAvailable}");
+//     }
+// }
+
+class Doctors
 {
     public string Name { get; set; } = "";
-    public string Specialization { get; set; } = "";
-    public int Experience { get; set; }
+
+    private int experience;
+
+    public int Experience
+    {
+        get { return experience; }
+        set
+        {
+            if (value > 0)
+            {
+                experience = value;
+            }
+            else
+            {
+                Console.WriteLine("Experience cannot be negative");
+                Console.WriteLine($"Experience after invalid update: {experience}");
+            }
+        }
+    }
+
     public bool IsAvailable { get; set; }
 }
 
@@ -623,30 +681,13 @@ class Program
 {
     static void Main(string[] args)
     {
-        Doctor doctor1 = new Doctor();
+        Doctors doctor = new Doctors();
+        doctor.Name = "Rajdatta";
+        doctor.Experience = -5;
+        doctor.IsAvailable = true;
 
-        doctor1.Name = "Rajdatta";
-        doctor1.Specialization = "Orthopedics";
-        doctor1.Experience = 18;
-        doctor1.IsAvailable = true;
-
-        Doctor doctor2 = new Doctor();
-
-        doctor2.Name = "Amol";
-        doctor2.Specialization = "Orthopedics";
-        doctor2.Experience = 19;
-        doctor2.IsAvailable = true;
-
-        Console.WriteLine("=============== Doctor1 Details ==================");
-        Console.WriteLine($"Doctor Name: {doctor1.Name}");
-        Console.WriteLine($"Doctor Specialization: {doctor1.Specialization}");
-        Console.WriteLine($"Doctor Experience: {doctor1.Experience}");
-        Console.WriteLine($"Doctor is available: {doctor1.IsAvailable}");
-
-        Console.WriteLine("=============== Doctor1 Details ==================");
-        Console.WriteLine($"Doctor Name: {doctor2.Name}");
-        Console.WriteLine($"Doctor Specialization: {doctor2.Specialization}");
-        Console.WriteLine($"Doctor Experience: {doctor2.Experience}");
-        Console.WriteLine($"Doctor is available: {doctor2.IsAvailable}");
+        Console.WriteLine($"Doctor Name: {doctor.Name}");
+        Console.WriteLine($"Experience: {doctor.Experience}");
+        Console.WriteLine($"Available: {doctor.IsAvailable}");
     }
 }
