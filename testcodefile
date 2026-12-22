@@ -733,35 +733,87 @@
 // }
 
 // =================== Constructor Overloading ===================
-class Doctors
+// class Doctors
+// {
+//     public string Name { get; set; } = "";
+//     public string Specialization { get; set; } = "";
+//     public int Experience { get; set; }
+//     public bool IsAvailable { get; set; }
+
+//     public Doctors()
+//     {
+//         Name = "Unknown";
+//         Specialization = "General Medicine";
+//         Experience = 0;
+//         IsAvailable = false;
+//     }
+
+//     public Doctors(string name, string specialization)
+//     {
+//         Name = name;
+//         Specialization = specialization;
+//         Experience = 0;
+//         IsAvailable = false;
+//     }
+
+//     public Doctors(string name, string specialization, int experience, bool isAvailable)
+//     {
+//         Name = name;
+//         Specialization = specialization;
+//         Experience = experience;
+//         IsAvailable = isAvailable;
+//     }
+// }
+
+// class Program
+// {
+//     static void Main(string[] args)
+//     {
+//         Doctors doctor1 = new Doctors();
+//         Doctors doctor2 = new Doctors("Rajdatta", "Orthopedics");
+//         Doctors doctor3 = new Doctors("Amol", "Pediatrics", 12, true);
+
+//         Console.WriteLine("============= Doctor1 ==============");
+//         Console.WriteLine($"Doctor Name: {doctor1.Name}");
+//         Console.WriteLine($"Specialization: {doctor1.Specialization}");
+//         Console.WriteLine($"Experience: {doctor1.Experience}");
+//         Console.WriteLine($"Available: {doctor1.IsAvailable}");
+
+//         Console.WriteLine("============= Doctor2 ==============");
+//         Console.WriteLine($"Doctor Name: {doctor2.Name}");
+//         Console.WriteLine($"Specialization: {doctor2.Specialization}");
+//         Console.WriteLine($"Experience: {doctor2.Experience}");
+//         Console.WriteLine($"Available: {doctor2.IsAvailable}");
+
+//         Console.WriteLine("============= Doctor3 ==============");
+//         Console.WriteLine($"Doctor Name: {doctor3.Name}");
+//         Console.WriteLine($"Specialization: {doctor3.Specialization}");
+//         Console.WriteLine($"Experience: {doctor3.Experience}");
+//         Console.WriteLine($"Available: {doctor3.IsAvailable}");
+//     }
+// }
+
+// ================ Encapsulation ================
+class Patient
 {
-    public string Name { get; set; } = "";
-    public string Specialization { get; set; } = "";
-    public int Experience { get; set; }
-    public bool IsAvailable { get; set; }
+    public string Name { get; set; }
+    private string medicalHistory = "";
 
-    public Doctors()
+    public void UpdateMedicalHistory(string history)
     {
-        Name = "Unknown";
-        Specialization = "General Medicine";
-        Experience = 0;
-        IsAvailable = false;
+        if (!string.IsNullOrWhiteSpace(history))
+        {
+            medicalHistory = history;
+        }
+        else
+        {
+            Console.WriteLine("Medical history cannot be empty");
+        }
     }
 
-    public Doctors(string name, string specialization)
+    public string GetMedicalHistory()
     {
-        Name = name;
-        Specialization = specialization;
-        Experience = 0;
-        IsAvailable = false;
-    }
-
-    public Doctors(string name, string specialization, int experience, bool isAvailable)
-    {
-        Name = name;
-        Specialization = specialization;
-        Experience = experience;
-        IsAvailable = isAvailable;
+        return medicalHistory;
     }
 }
 
@@ -769,26 +821,20 @@ class Program
 {
     static void Main(string[] args)
     {
-        Doctors doctor1 = new Doctors();
-        Doctors doctor2 = new Doctors("Rajdatta", "Orthopedics");
-        Doctors doctor3 = new Doctors("Amol", "Pediatrics", 12, true);
+        Patient pat1 = new Patient();
+        pat1.Name = "Pathik";
+        pat1.UpdateMedicalHistory("Diabeties");
+        Patient pat2 = new Patient();
+        pat2.Name = "Amol";
 
-        Console.WriteLine("============= Doctor1 ==============");
-        Console.WriteLine($"Doctor Name: {doctor1.Name}");
-        Console.WriteLine($"Specialization: {doctor1.Specialization}");
-        Console.WriteLine($"Experience: {doctor1.Experience}");
-        Console.WriteLine($"Available: {doctor1.IsAvailable}");
+        Console.WriteLine("============= Patient 1 ==============");
+        Console.WriteLine($"Patient Name: {pat1.Name}");
+        Console.WriteLine($"Medical History: {pat1.GetMedicalHistory()}");
+        Console.WriteLine($"Medical history after invalid update : {pat1.GetMedicalHistory()}");
 
-        Console.WriteLine("============= Doctor2 ==============");
-        Console.WriteLine($"Doctor Name: {doctor2.Name}");
-        Console.WriteLine($"Specialization: {doctor2.Specialization}");
-        Console.WriteLine($"Experience: {doctor2.Experience}");
-        Console.WriteLine($"Available: {doctor2.IsAvailable}");
-
-        Console.WriteLine("============= Doctor3 ==============");
-        Console.WriteLine($"Doctor Name: {doctor3.Name}");
-        Console.WriteLine($"Specialization: {doctor3.Specialization}");
-        Console.WriteLine($"Experience: {doctor3.Experience}");
-        Console.WriteLine($"Available: {doctor3.IsAvailable}");
+        Console.WriteLine("============= Patient 2 ==============");
+        Console.WriteLine($"Patient Name: {pat2.Name}");
+        Console.WriteLine($"Medical History: {pat2.GetMedicalHistory()}");
+        Console.WriteLine($"Medical history after invalid update : {pat2.GetMedicalHistory()}");
     }
 }
