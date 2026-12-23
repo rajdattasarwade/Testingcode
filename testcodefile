@@ -1,802 +1,862 @@
-// Console.WriteLine("Hello, Rajdatta!");
-// Console.WriteLine("I have started learning C#");
-// Console.WriteLine("My goal is to become a .Net Full Stack Developer");
+// // Console.WriteLine("Hello, Rajdatta!");
+// // Console.WriteLine("I have started learning C#");
+// // Console.WriteLine("My goal is to become a .Net Full Stack Developer");
 
-// string name = "Rajdatta";
-// int age = 40;
-// double salary = 10000.50;
-// bool isDeveloper = true;
-// string technology = "Angular";
-// bool isLearningDotNet = true;
+// // string name = "Rajdatta";
+// // int age = 40;
+// // double salary = 10000.50;
+// // bool isDeveloper = true;
+// // string technology = "Angular";
+// // bool isLearningDotNet = true;
 
-// Console.WriteLine(name);
-// Console.WriteLine(age);
-// Console.WriteLine(salary);
-// Console.WriteLine(isDeveloper);
+// // Console.WriteLine(name);
+// // Console.WriteLine(age);
+// // Console.WriteLine(salary);
+// // Console.WriteLine(isDeveloper);
 
-// Console.WriteLine($"My name is {name}");
-// Console.WriteLine($"My age is {40}");
-// Console.WriteLine($"My current technology is {technology}");
-// Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
+// // Console.WriteLine($"My name is {name}");
+// // Console.WriteLine($"My age is {40}");
+// // Console.WriteLine($"My current technology is {technology}");
+// // Console.WriteLine($"Am I learning .NET ?  {isLearningDotNet}");
 
-// Console.WriteLine("Enter your name : ");
-// string? yourname = Console.ReadLine();
-// Console.WriteLine("Enter your favourite programming language : ");
-// string? language = Console.ReadLine();
-// Console.WriteLine($"Hello {yourname}");
-// Console.WriteLine($"Your Favourite programming language is : {language}");
+// // Console.WriteLine("Enter your name : ");
+// // string? yourname = Console.ReadLine();
+// // Console.WriteLine("Enter your favourite programming language : ");
+// // string? language = Console.ReadLine();
+// // Console.WriteLine($"Hello {yourname}");
+// // Console.WriteLine($"Your Favourite programming language is : {language}");
 
-// Console.WriteLine("Enter your age : ");
-// int yourage = Convert.ToInt32(Console.ReadLine());
-// Console.WriteLine($"Your current age is : {yourage}");
-// Console.WriteLine($"After 5 years, your age will be {yourage + 5}");
+// // Console.WriteLine("Enter your age : ");
+// // int yourage = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine($"Your current age is : {yourage}");
+// // Console.WriteLine($"After 5 years, your age will be {yourage + 5}");
 
-// int a = 20;
-// int b = 6;
+// // int a = 20;
+// // int b = 6;
 
-// Console.WriteLine($"Addittion: {a + b}");
-// Console.WriteLine($"Substraction: {a - b}");
-// Console.WriteLine($"Mulitiplication: {a * b}");
-// Console.WriteLine($"Division: {a / b}");
-// Console.WriteLine($"Remainder: {a % b}");
+// // Console.WriteLine($"Addittion: {a + b}");
+// // Console.WriteLine($"Substraction: {a - b}");
+// // Console.WriteLine($"Mulitiplication: {a * b}");
+// // Console.WriteLine($"Division: {a / b}");
+// // Console.WriteLine($"Remainder: {a % b}");
 
-// Console.WriteLine("Enter your first number: ");
-// int numone = Convert.ToInt32(Console.ReadLine());
-// Console.WriteLine("Enter your second number: ");
-// int numtwo = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine("Enter your first number: ");
+// // int numone = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine("Enter your second number: ");
+// // int numtwo = Convert.ToInt32(Console.ReadLine());
 
-// Console.WriteLine($"Addittion: {numone + numtwo}");
-// Console.WriteLine($"Substraction: {numone - numtwo}");
-// Console.WriteLine($"Mulitiplication: {numone * numtwo}");
-// Console.WriteLine($"Division: {numone / numtwo}");
-// Console.WriteLine($"Remainder: {numone % numtwo}");
+// // Console.WriteLine($"Addittion: {numone + numtwo}");
+// // Console.WriteLine($"Substraction: {numone - numtwo}");
+// // Console.WriteLine($"Mulitiplication: {numone * numtwo}");
+// // Console.WriteLine($"Division: {numone / numtwo}");
+// // Console.WriteLine($"Remainder: {numone % numtwo}");
 
-// ----------------- Comparison operators ---------------------
-// int a = 20;
-// int b = 10;
+// // ----------------- Comparison operators ---------------------
+// // int a = 20;
+// // int b = 10;
 
-// Console.WriteLine(a == b);
-// Console.WriteLine(a != b);
-// Console.WriteLine(a > b);
-// Console.WriteLine(a < b);
-// Console.WriteLine(a >= b);
-// Console.WriteLine(a <= b);
+// // Console.WriteLine(a == b);
+// // Console.WriteLine(a != b);
+// // Console.WriteLine(a > b);
+// // Console.WriteLine(a < b);
+// // Console.WriteLine(a >= b);
+// // Console.WriteLine(a <= b);
 
-// Console.WriteLine("Enter your first number : ");
-// int a = Convert.ToInt32(Console.ReadLine());
-// Console.WriteLine("Enter your second number : ");
-// int b = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine("Enter your first number : ");
+// // int a = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine("Enter your second number : ");
+// // int b = Convert.ToInt32(Console.ReadLine());
 
-// Console.WriteLine($"Are numbers equal ? {a == b}" );
-// Console.WriteLine($"Are numbers different ? {a != b}" );
-// Console.WriteLine($"Is first number greater ? {a > b}" );
-// Console.WriteLine($"Is first number smaller ? {a < b}" );
-// Console.WriteLine($"Is first number greater than or equal to second ? {a >= b}" );
+// // Console.WriteLine($"Are numbers equal ? {a == b}" );
+// // Console.WriteLine($"Are numbers different ? {a != b}" );
+// // Console.WriteLine($"Is first number greater ? {a > b}" );
+// // Console.WriteLine($"Is first number smaller ? {a < b}" );
+// // Console.WriteLine($"Is first number greater than or equal to second ? {a >= b}" );
 
-// int age = 20;
+// // int age = 20;
 
-// if(age >= 18)
+// // if(age >= 18)
+// // {
+// //     Console.WriteLine("You are eligible to vote");
+// // }
+// // else
+// // {
+// //     Console.WriteLine("You are not eligible to vote");
+// // }
+
+// // Console.WriteLine("Enter employee name : ");
+// // string? yourname = Console.ReadLine();
+// // Console.WriteLine("Enter monthly salary : ");
+// // decimal salary = Convert.ToDecimal(Console.ReadLine());
+// // Console.WriteLine($"Monthly Salary: {salary}");
+
+// // Console.WriteLine($"Employee Name: {yourname}");
+// // if (salary >= 100000)
+// // {
+// //     Console.WriteLine("Salary Category: High Salary");
+// // }
+// // else if (salary >= 50000 && salary < 100000)
+// // {
+// //     Console.WriteLine("Salary Category: Medium Salary");
+// // }
+// // else {
+// //     Console.WriteLine("Salary Category: Low Salary");
+// // }
+
+// // Console.WriteLine("Accept the patient's age : ");
+// // int patientage = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine("Does a patient have an appointment? ");
+// // bool appointment = Convert.ToBoolean(Console.ReadLine());
+// // Console.WriteLine($"Is doctor available?");
+// // bool availability = Convert.ToBoolean(Console.ReadLine());
+
+// // if (patientage >= 18 && appointment == true)
+// // {
+// //     Console.WriteLine("Patient meets the appointment requirements");
+// // }
+// // if (patientage < 18 || !appointment)
+// // {
+// //     Console.WriteLine("Patient requires addittional assistance");
+// // }
+// // else
+// // {
+// //     Console.WriteLine("No addittional assistance required");
+// // }
+// // if (!availability)
+// // {
+// //     Console.WriteLine("Doctor is currently unavailable");
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Doctor is available");
+// // }
+
+// // Console.WriteLine("Employee name: ");
+// // string? empname = Console.ReadLine();
+// // Console.WriteLine("Monthly salary: ");
+// // decimal salary = Convert.ToDecimal(Console.ReadLine());
+// // Console.WriteLine("Years of experience ");
+// // int yrsofexp = Convert.ToInt32(Console.ReadLine());
+// // Console.WriteLine($"Employeee is permanent? ");
+// // bool permanent = Convert.ToBoolean(Console.ReadLine());
+
+// // Console.WriteLine($"Employee name: {empname}");
+// // Console.WriteLine($"Monthly salary: {salary}");
+// // Console.WriteLine($"Years of experience {yrsofexp}");
+// // Console.WriteLine($"Employeee is permanent? {(permanent ? "Permanent" : "Contract")}");
+// // if (permanent)
+// // {
+// //     if (yrsofexp >= 5)
+// //     {
+// //         Console.WriteLine("Employee is eligible for bonus");
+// //         if (salary >= 100000)
+// //         {
+// //             decimal bonus = salary * 20 / 100;
+// //             Console.WriteLine("Bonus Percentage: 20%");
+// //             Console.WriteLine($"Bonus Amount: {bonus}");
+// //             Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+// //         }
+// //         else
+// //         {
+// //             decimal bonus = salary * 10 / 100;
+// //             Console.WriteLine("Bonus Percentage: 10%");
+// //             Console.WriteLine($"Bonus Amount: {bonus}");
+// //             Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+// //         }
+// //     }
+// //     else
+// //     {
+// //         Console.WriteLine("Not eligible: Less than 5 years experience");
+// //         Console.WriteLine($"Total Salary: {salary}");
+// //     }
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Not eligible: Employee is not permanent");
+// //     Console.WriteLine($"Total Salary: {salary}");
+// // }
+
+// // Console.WriteLine("Select a deparment");
+// // Console.WriteLine("1. Cardiology");
+// // Console.WriteLine("2. Neurology");
+// // Console.WriteLine("3. Orthopedics");
+// // Console.WriteLine("4. Dermatology ");
+// // Console.WriteLine("5. Pediatrics");
+
+// // Console.WriteLine("Enter department number: ");
+// // int department = Convert.ToInt32(Console.ReadLine());
+
+// // switch (department)
+// // {
+// //     case 1:
+// //         Console.WriteLine("You selected Cardiology department");
+// //         break;
+// //     case 2:
+// //         Console.WriteLine("You selected Neurology department");
+// //         break;
+// //     case 3:
+// //         Console.WriteLine("You selected Orthopedics department");
+// //         break;
+// //     case 4:
+// //         Console.WriteLine("You selected Dermatology department");
+// //         break;
+// //     case 5:
+// //         Console.WriteLine("You selected Pediatrics department");
+// //         break;
+// //     default:
+// //         Console.WriteLine("Invalid department selection");
+// //         break;
+// // }
+
+// // Console.WriteLine("Enter a number: ");
+// // int multiplicationNumber = Convert.ToInt32(Console.ReadLine());
+
+// // Console.WriteLine("Multiplication table for your entered number:");
+// // for (int i = 1; i <= 10; i++)
+// // {
+// //     Console.WriteLine($"{multiplicationNumber} x {i} = {(multiplicationNumber * i)}");
+// // }
+
+// // Console.WriteLine("Enter a number: ");
+// // int sumOfNumber = Convert.ToInt32(Console.ReadLine());
+// // int totalNumbers = 0;
+// // int i = 1;
+// // while (i <= sumOfNumber)
+// // {
+// //     totalNumbers = totalNumbers + i;
+// //     i++;
+// // }
+// // Console.WriteLine($"Sum of Numbers from {i - sumOfNumber} to {sumOfNumber} : {totalNumbers}");
+
+// // int choice;
+
+// // do
+// // {
+// //     Console.WriteLine("============= Healthcare Appointment System ================");
+// //     Console.WriteLine("1. Book Appointment");
+// //     Console.WriteLine("2. View Appoinment");
+// //     Console.WriteLine("3. Cancel Appointment");
+// //     Console.WriteLine("4. Exit");
+// //     Console.WriteLine("Enter your choice: ");
+// //     choice = Convert.ToInt32(Console.ReadLine());
+// //     switch (choice)
+// //     {
+// //         case 1:
+// //             Console.WriteLine("Appointment Booking Selected");
+// //             break;
+// //         case 2:
+// //             Console.WriteLine("View Appointment selected");
+// //             break;
+// //         case 3:
+// //             Console.WriteLine("Cancelled Appointment selected");
+// //             break;
+// //         case 4:
+// //             Console.WriteLine("Thank you for using the system");
+// //             break;
+// //         default:
+// //             Console.WriteLine("Invalid choice. Please select between 1 and 4.");
+// //             break;
+// //     }
+// // } while (choice != 4);
+
+// // string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
+
+// // Console.WriteLine("=========== Available Doctors ===========");
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+// // Console.WriteLine($"Total Doctors: {doctors.Length}");
+
+// // =================== Break and Continue =====================
+// // string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
+
+// // Console.WriteLine("=========== Available Doctors ===========");
+// // foreach (string doctor in doctors)
+// // {
+// //     if (doctor == "Dr. Kumar")
+// //     {
+// //         continue;
+// //     }
+// //     Console.WriteLine(doctor);
+// // }
+
+// // foreach (string doctor in doctors)
+// // {
+// //     if (doctor == "Dr. Deshmukh")
+// //     {
+// //         Console.WriteLine($"Searching for {doctor}");
+// //         Console.WriteLine($"Doctor Found: {doctor}");
+// //         break;
+// //     }
+// // }
+
+// // void DisplayWelcomeMessage()
+// // {
+// //     Console.WriteLine("Welcome to Healthcare Appointment System");
+// // }
+
+// // DisplayWelcomeMessage();
+// // DisplayWelcomeMessage();
+// // DisplayWelcomeMessage();
+
+// // void DisplayThankYouMessage()
+// // {
+// //     Console.WriteLine("Thank you for using Healthcare Appointment System");
+// // }
+
+// // DisplayThankYouMessage();
+
+// // void DisplayDoctorDetails(
+// //     string doctorName,
+// //     string specialization,
+// //     int experience,
+// //     bool isAvailable
+// // )
+// // {
+// //     Console.WriteLine("========== Doctor Details ==========");
+// //     Console.WriteLine($"Doctor name: {doctorName}");
+// //     Console.WriteLine($"Specialization: {specialization}");
+// //     Console.WriteLine($"Year of Experience: {experience} years");
+// //     Console.WriteLine($"Availability: {isAvailable}");
+// // }
+
+// // DisplayDoctorDetails("Dr. Sharma", "Cardiology", 15, true);
+// // DisplayDoctorDetails("Dr. Patil", "Neurology", 10, false);
+// // DisplayDoctorDetails("Dr. Kumar", "Orthopedics", 8, true);
+
+// // decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
+// // {
+// //     return consultationFee + serviceCharge;
+// // }
+
+// // Console.WriteLine("Enter consultation fee: ");
+// // decimal conFee = Convert.ToDecimal(Console.ReadLine());
+
+// // Console.WriteLine("Enter service charge: ");
+// // decimal serCharge = Convert.ToDecimal(Console.ReadLine());
+
+// // decimal totalFee = CalculateAppointmentFee(conFee, serCharge);
+
+// // Console.WriteLine($"Total Appointment Fee: {totalFee}");
+
+// // ================== Method Overloading ==================
+
+// // using System;
+
+// // class Program
+// // {
+// // static void Main(string[] args)
+// // {
+// //     Console.WriteLine("Enter consultation fee: ");
+// //     decimal conFee = Convert.ToDecimal(Console.ReadLine());
+
+// //     Console.WriteLine("Enter service charge: ");
+// //     decimal serCharge = Convert.ToDecimal(Console.ReadLine());
+
+// //     Console.WriteLine("Enter emergency charge: ");
+// //     decimal emergencyCharge = Convert.ToDecimal(Console.ReadLine());
+
+// //     Console.WriteLine($"Basic Appointment Fee: {CalculateAppointmentFee(conFee)}");
+// //     Console.WriteLine(
+// //         $"Stamdard Appointment Fee: {CalculateAppointmentFee(conFee, serCharge)}"
+// //     );
+// //     Console.WriteLine(
+// //         $"Emergency Appointment Fee: {CalculateAppointmentFee(conFee, serCharge, emergencyCharge)}"
+// //     );
+// // }
+
+// // static decimal CalculateAppointmentFee(decimal consultationFee)
+// // {
+// //     return consultationFee;
+// // }
+
+// // static decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
+// // {
+// //     return consultationFee + serviceCharge;
+// // }
+
+// // static decimal CalculateAppointmentFee(
+// //     decimal consultationFee,
+// //     decimal serviceCharge,
+// //     decimal emergencyCharge
+// // )
+// // {
+// //     return consultationFee + serviceCharge + emergencyCharge;
+// // }
+
+// // static void Main(string[] args)
+// // {
+// //     BookAppointment("Rajdatta");
+// //     BookAppointment("Rahul", "Cardiology");
+// //     BookAppointment(patientName: "Priya", isEmergency: true, consultationFee: 1500m);
+// // }
+
+// // static void BookAppointment(
+// //     string patientName,
+// //     string department = "General Medicine",
+// //     bool isEmergency = false,
+// //     decimal consultationFee = 500m
+// // )
+// // {
+// //     Console.WriteLine($"Patient Name: {patientName}");
+// //     Console.WriteLine($"Department: {department}");
+// //     Console.WriteLine($"Is Emergency: {isEmergency}");
+// //     Console.WriteLine($"Consultation Fee: {consultationFee}");
+// // }
+
+// // }
+
+// // string[] doctors = { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta", "Dr. Deshmukh" };
+
+// // Console.WriteLine($"First Doctor: {doctors[0]}");
+// // Console.WriteLine($"Last Doctor: {doctors[doctors.Length - 1]}");
+// // doctors[2] = "Dr. Joshi";
+// // Console.WriteLine("Updated Doctor List:");
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+
+// // Console.WriteLine($"Total Doctors: {doctors.Length}");
+
+// // Console.WriteLine("How many patients do you want to register?");
+
+// // int patients = Convert.ToInt32(Console.ReadLine());
+
+// // string[] patientsArr = new String[patients];
+
+// // for (int i = 0; i < patients; i++)
+// // {
+// //     Console.WriteLine($"Enter patient {i + 1}");
+// //     patientsArr[i] = Console.ReadLine() ?? "";
+// // }
+
+// // Console.WriteLine("======= Registered Patients ========");
+// // foreach (string patient in patientsArr)
+// // {
+// //     Console.WriteLine(patient);
+// // }
+// // Console.WriteLine($"Total Registered Patients: {patients}");
+
+// // Console.WriteLine("Enter details of 5 doctors?");
+
+// // List<string> doctors = new();
+
+// // for (int i = 0; i < 5; i++)
+// // {
+// //     Console.WriteLine($"Enter patient {i + 1}");
+// //     doctors.Add(Console.ReadLine() ?? "");
+// // }
+
+// // Console.WriteLine("======= Original Doctor List ========");
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+// // bool isRemoved = doctors.Remove("Dr. Kumar");
+// // if (isRemoved)
+// // {
+// //     Console.WriteLine("Dr. Kumar removed successfully");
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Dr. Kumar not found");
+// // }
+
+// // Console.WriteLine($"Dr. Patil exists: {doctors.Contains("Dr. Patil")}");
+// // Console.WriteLine("======= Updated Doctor List ========");
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+// // Console.WriteLine($"Total Doctors: {doctors.Count}");
+
+// // List<string> doctors = new() { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta" };
+
+// // doctors.Insert(1, "Dr. Joshi");
+// // doctors.RemoveAt(3);
+// // int indexDoc = doctors.IndexOf("Dr. Mehta");
+// // Console.WriteLine($"Dr. Mehta found at index: {indexDoc}");
+// // if (doctors.Contains("Dr. Kumar"))
+// // {
+// //     Console.WriteLine("Dr. Kumar found");
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Dr. Kumar not found");
+// // }
+// // Console.WriteLine("======= Updated Doctor List ========");
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+// // Console.WriteLine($"Total Doctors: {doctors.Count}");
+
+// // List<string> doctors = new()
+// // {
+// //     "Dr. Sharma",
+// //     "Dr. Patil",
+// //     "Dr. Kumar",
+// //     "Dr. Mehta",
+// //     "Dr. Deshmukh",
+// // };
+
+// // Console.WriteLine("======= Original Doctor List ========");
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+
+// // Console.WriteLine("======= Alphabetically Sorted Doctors ========");
+// // doctors.Sort();
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+
+// // Console.WriteLine("======= Reverse Alphabetically Order ========");
+// // doctors.Reverse();
+// // foreach (string doctor in doctors)
+// // {
+// //     Console.WriteLine(doctor);
+// // }
+
+// // Console.WriteLine($"Total Doctors: {doctors.Count}");
+
+// // try
+// // {
+// //     Console.WriteLine("Enter your age");
+// //     int age = Convert.ToInt32(Console.ReadLine());
+// //     Console.WriteLine($"Your age is {age}");
+// // }
+// // catch (FormatException)
+// // {
+// //     Console.WriteLine("Invalid input. Please enter a valid age.");
+// // }
+
+// // try
+// // {
+// //     Console.WriteLine("Enter patient's age");
+// //     int age = Convert.ToInt32(Console.ReadLine());
+// //     if (age >= 18)
+// //     {
+// //         Console.WriteLine("Patient is an adult");
+// //     }
+// //     else
+// //     {
+// //         Console.WriteLine("Patient is minor");
+// //     }
+// // }
+// // catch (FormatException)
+// // {
+// //     Console.WriteLine("Invalid input. Please enter a valid age.");
+// // }
+// // finally
+// // {
+// //     Console.WriteLine("Patient age verification completed");
+// // }
+
+// // ================== Healthcare Consultation Fee Calculator =======================
+// // try
+// // {
+// //     Console.WriteLine("Enter total consultation fee: ");
+// //     int consultationFee = Convert.ToInt32(Console.ReadLine());
+// //     Console.WriteLine("Enter number of patients: ");
+// //     int noOfPatients = Convert.ToInt32(Console.ReadLine());
+// //     int conFeePerPatient = consultationFee / noOfPatients;
+// //     Console.WriteLine($"Consultation Fee Per Patient: {conFeePerPatient}");
+// // }
+// // catch (FormatException)
+// // {
+// //     Console.WriteLine("Please enter valid numbers.");
+// // }
+// // catch (DivideByZeroException)
+// // {
+// //     Console.WriteLine("Cannot divide by zero.");
+// // }
+// // catch (OverflowException)
+// // {
+// //     Console.WriteLine("Number is too large or too small.");
+// // }
+// // finally
+// // {
+// //     Console.WriteLine("Calculation process completed");
+// // }
+
+// // ================== Healthcare Patient Age Validation =======================
+
+// // Console.WriteLine("Enter patient's age");
+// // string? input = Console.ReadLine();
+// // bool isValidAge = int.TryParse(input, out int age);
+// // if (isValidAge)
+// // {
+// //     if (age >= 18)
+// //     {
+// //         Console.WriteLine("Patient is an adult");
+// //     }
+// //     else if (age < 0)
+// //     {
+// //         Console.WriteLine("Age cannot be negative");
+// //     }
+// //     else
+// //     {
+// //         Console.WriteLine("Patient is a minor");
+// //     }
+// // }
+// // else
+// // {
+// //     Console.WriteLine("Please enter a valid age.");
+// // }
+
+// // ======================== OOPS ===========================
+
+// // class Doctor
+// // {
+// //     public string Name { get; set; } = "";
+// //     public string Specialization { get; set; } = "";
+// //     public int Experience { get; set; }
+// //     public bool IsAvailable { get; set; }
+// // }
+
+// // class Program
+// // {
+// //     static void Main(string[] args)
+// //     {
+// //         Doctor doctor1 = new Doctor();
+
+// //         doctor1.Name = "Rajdatta";
+// //         doctor1.Specialization = "Orthopedics";
+// //         doctor1.Experience = 18;
+// //         doctor1.IsAvailable = true;
+
+// //         Doctor doctor2 = new Doctor();
+
+// //         doctor2.Name = "Amol";
+// //         doctor2.Specialization = "Orthopedics";
+// //         doctor2.Experience = 19;
+// //         doctor2.IsAvailable = true;
+
+// //         Console.WriteLine("=============== Doctor1 Details ==================");
+// //         Console.WriteLine($"Doctor Name: {doctor1.Name}");
+// //         Console.WriteLine($"Doctor Specialization: {doctor1.Specialization}");
+// //         Console.WriteLine($"Doctor Experience: {doctor1.Experience}");
+// //         Console.WriteLine($"Doctor is available: {doctor1.IsAvailable}");
+
+// //         Console.WriteLine("=============== Doctor2 Details ==================");
+// //         Console.WriteLine($"Doctor Name: {doctor2.Name}");
+// //         Console.WriteLine($"Doctor Specialization: {doctor2.Specialization}");
+// //         Console.WriteLine($"Doctor Experience: {doctor2.Experience}");
+// //         Console.WriteLine($"Doctor is available: {doctor2.IsAvailable}");
+// //     }
+// // }
+
+// // class Doctors
+// // {
+// //     public string Name { get; set; } = "";
+
+// //     private int experience;
+
+// //     public int Experience
+// //     {
+// //         get { return experience; }
+// //         set
+// //         {
+// //             if (value >= 0)
+// //             {
+// //                 experience = value;
+// //             }
+// //             else
+// //             {
+// //                 Console.WriteLine("Experience cannot be negative");
+// //                 Console.WriteLine($"Experience after invalid update: {experience}");
+// //             }
+// //         }
+// //     }
+
+// //     public bool IsAvailable { get; set; }
+// // }
+
+// // class Program
+// // {
+// //     static void Main(string[] args)
+// //     {
+// //         Doctors doctor = new Doctors();
+// //         doctor.Name = "Rajdatta";
+// //         doctor.Experience = 15;
+// //         doctor.IsAvailable = true;
+
+// //         Console.WriteLine($"Doctor Name: {doctor.Name}");
+// //         Console.WriteLine($"Experience: {doctor.Experience}");
+// //         Console.WriteLine($"Available: {doctor.IsAvailable}");
+
+// //         doctor.Experience = -5;
+// //     }
+// // }
+
+// // =================== Constructors ===============================
+// // class Doctors
+// // {
+// //     public string Name { get; set; } = "";
+// //     public string Specialization { get; set; }
+// //     public int Experience { get; set; }
+// //     public bool IsAvailable { get; set; }
+
+// //     public Doctors(string name, string specialization, int experience, bool isAvailable)
+// //     {
+// //         Name = name;
+// //         Specialization = specialization;
+// //         Experience = experience;
+// //         IsAvailable = isAvailable;
+// //     }
+// // }
+
+// // class Program
+// // {
+// //     static void Main(string[] args)
+// //     {
+// //         Doctors doctor1 = new Doctors("Rajdatta", "Orthopedics", 15, true);
+// //         Doctors doctor2 = new Doctors("Amol", "Pediatrics", 12, true);
+
+// //         Console.WriteLine("============= Doctor1 ==============");
+// //         Console.WriteLine($"Doctor Name: {doctor1.Name}");
+// //         Console.WriteLine($"Specialization: {doctor1.Specialization}");
+// //         Console.WriteLine($"Experience: {doctor1.Experience}");
+// //         Console.WriteLine($"Available: {doctor1.IsAvailable}");
+
+// //         Console.WriteLine("============= Doctor2 ==============");
+// //         Console.WriteLine($"Doctor Name: {doctor2.Name}");
+// //         Console.WriteLine($"Specialization: {doctor2.Specialization}");
+// //         Console.WriteLine($"Experience: {doctor2.Experience}");
+// //         Console.WriteLine($"Available: {doctor2.IsAvailable}");
+// //     }
+// // }
+
+// // =================== Constructor Overloading ===================
+// // class Doctors
+// // {
+// //     public string Name { get; set; } = "";
+// //     public string Specialization { get; set; } = "";
+// //     public int Experience { get; set; }
+// //     public bool IsAvailable { get; set; }
+
+// //     public Doctors()
+// //     {
+// //         Name = "Unknown";
+// //         Specialization = "General Medicine";
+// //         Experience = 0;
+// //         IsAvailable = false;
+// //     }
+
+// //     public Doctors(string name, string specialization)
+// //     {
+// //         Name = name;
+// //         Specialization = specialization;
+// //         Experience = 0;
+// //         IsAvailable = false;
+// //     }
+
+// //     public Doctors(string name, string specialization, int experience, bool isAvailable)
+// //     {
+// //         Name = name;
+// //         Specialization = specialization;
+// //         Experience = experience;
+// //         IsAvailable = isAvailable;
+// //     }
+// // }
+
+// // class Program
+// // {
+// //     static void Main(string[] args)
+// //     {
+// //         Doctors doctor1 = new Doctors();
+// //         Doctors doctor2 = new Doctors("Rajdatta", "Orthopedics");
+// //         Doctors doctor3 = new Doctors("Amol", "Pediatrics", 12, true);
+
+// //         Console.WriteLine("============= Doctor1 ==============");
+// //         Console.WriteLine($"Doctor Name: {doctor1.Name}");
+// //         Console.WriteLine($"Specialization: {doctor1.Specialization}");
+// //         Console.WriteLine($"Experience: {doctor1.Experience}");
+// //         Console.WriteLine($"Available: {doctor1.IsAvailable}");
+
+// //         Console.WriteLine("============= Doctor2 ==============");
+// //         Console.WriteLine($"Doctor Name: {doctor2.Name}");
+// //         Console.WriteLine($"Specialization: {doctor2.Specialization}");
+// //         Console.WriteLine($"Experience: {doctor2.Experience}");
+// //         Console.WriteLine($"Available: {doctor2.IsAvailable}");
+
+// //         Console.WriteLine("============= Doctor3 ==============");
+// //         Console.WriteLine($"Doctor Name: {doctor3.Name}");
+// //         Console.WriteLine($"Specialization: {doctor3.Specialization}");
+// //         Console.WriteLine($"Experience: {doctor3.Experience}");
+// //         Console.WriteLine($"Available: {doctor3.IsAvailable}");
+// //     }
+// // }
+
+// // ================ Encapsulation ================
+// // class Patient
+// // {
+// //     public string Name { get; set; }
+// //     private string medicalHistory = "";
+
+// //     public void UpdateMedicalHistory(string history)
+// //     {
+// //         if (!string.IsNullOrWhiteSpace(history))
+// //         {
+// //             medicalHistory = history;
+// //         }
+// //         else
+// //         {
+// //             Console.WriteLine("Medical history cannot be empty");
+// //         }
+// //     }
+
+// //     public string GetMedicalHistory()
+// //     {
+// //         return medicalHistory;
+// //     }
+// // }
+
+// // class Program
+// // {
+// //     static void Main(string[] args)
+// //     {
+// //         Patient pat1 = new Patient();
+// //         pat1.Name = "Pathik";
+// //         pat1.UpdateMedicalHistory("Diabeties");
+// //         Patient pat2 = new Patient();
+// //         pat2.Name = "Amol";
+
+// //         Console.WriteLine("============= Patient 1 ==============");
+// //         Console.WriteLine($"Patient Name: {pat1.Name}");
+// //         Console.WriteLine($"Medical History: {pat1.GetMedicalHistory()}");
+// //         Console.WriteLine($"Medical history after invalid update : {pat1.GetMedicalHistory()}");
+
+// //         Console.WriteLine("============= Patient 2 ==============");
+// //         Console.WriteLine($"Patient Name: {pat2.Name}");
+// //         Console.WriteLine($"Medical History: {pat2.GetMedicalHistory()}");
+// //         pat2.UpdateMedicalHistory("");
+// //         Console.WriteLine($"Medical history after invalid update : {pat2.GetMedicalHistory()}");
+// //     }
+// // }
+
+// // =============== Access Modifiers ===================
+// class Person
 // {
-//     Console.WriteLine("You are eligible to vote");
-// }
-// else
-// {
-//     Console.WriteLine("You are not eligible to vote");
-// }
+//     public string Name { get; set; } = "";
+//     protected int age;
 
-// Console.WriteLine("Enter employee name : ");
-// string? yourname = Console.ReadLine();
-// Console.WriteLine("Enter monthly salary : ");
-// decimal salary = Convert.ToDecimal(Console.ReadLine());
-// Console.WriteLine($"Monthly Salary: {salary}");
-
-// Console.WriteLine($"Employee Name: {yourname}");
-// if (salary >= 100000)
-// {
-//     Console.WriteLine("Salary Category: High Salary");
-// }
-// else if (salary >= 50000 && salary < 100000)
-// {
-//     Console.WriteLine("Salary Category: Medium Salary");
-// }
-// else {
-//     Console.WriteLine("Salary Category: Low Salary");
-// }
-
-// Console.WriteLine("Accept the patient's age : ");
-// int patientage = Convert.ToInt32(Console.ReadLine());
-// Console.WriteLine("Does a patient have an appointment? ");
-// bool appointment = Convert.ToBoolean(Console.ReadLine());
-// Console.WriteLine($"Is doctor available?");
-// bool availability = Convert.ToBoolean(Console.ReadLine());
-
-// if (patientage >= 18 && appointment == true)
-// {
-//     Console.WriteLine("Patient meets the appointment requirements");
-// }
-// if (patientage < 18 || !appointment)
-// {
-//     Console.WriteLine("Patient requires addittional assistance");
-// }
-// else
-// {
-//     Console.WriteLine("No addittional assistance required");
-// }
-// if (!availability)
-// {
-//     Console.WriteLine("Doctor is currently unavailable");
-// }
-// else
-// {
-//     Console.WriteLine("Doctor is available");
-// }
-
-// Console.WriteLine("Employee name: ");
-// string? empname = Console.ReadLine();
-// Console.WriteLine("Monthly salary: ");
-// decimal salary = Convert.ToDecimal(Console.ReadLine());
-// Console.WriteLine("Years of experience ");
-// int yrsofexp = Convert.ToInt32(Console.ReadLine());
-// Console.WriteLine($"Employeee is permanent? ");
-// bool permanent = Convert.ToBoolean(Console.ReadLine());
-
-// Console.WriteLine($"Employee name: {empname}");
-// Console.WriteLine($"Monthly salary: {salary}");
-// Console.WriteLine($"Years of experience {yrsofexp}");
-// Console.WriteLine($"Employeee is permanent? {(permanent ? "Permanent" : "Contract")}");
-// if (permanent)
-// {
-//     if (yrsofexp >= 5)
+//     public void SetAge(int value)
 //     {
-//         Console.WriteLine("Employee is eligible for bonus");
-//         if (salary >= 100000)
+//         if (value >= 0)
 //         {
-//             decimal bonus = salary * 20 / 100;
-//             Console.WriteLine("Bonus Percentage: 20%");
-//             Console.WriteLine($"Bonus Amount: {bonus}");
-//             Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
-//         }
-//         else
-//         {
-//             decimal bonus = salary * 10 / 100;
-//             Console.WriteLine("Bonus Percentage: 10%");
-//             Console.WriteLine($"Bonus Amount: {bonus}");
-//             Console.WriteLine($"Total Salary Including Bonus: {salary + bonus}");
+//             age = value;
 //         }
 //     }
-//     else
-//     {
-//         Console.WriteLine("Not eligible: Less than 5 years experience");
-//         Console.WriteLine($"Total Salary: {salary}");
-//     }
-// }
-// else
-// {
-//     Console.WriteLine("Not eligible: Employee is not permanent");
-//     Console.WriteLine($"Total Salary: {salary}");
 // }
 
-// Console.WriteLine("Select a deparment");
-// Console.WriteLine("1. Cardiology");
-// Console.WriteLine("2. Neurology");
-// Console.WriteLine("3. Orthopedics");
-// Console.WriteLine("4. Dermatology ");
-// Console.WriteLine("5. Pediatrics");
-
-// Console.WriteLine("Enter department number: ");
-// int department = Convert.ToInt32(Console.ReadLine());
-
-// switch (department)
+// class Patient : Person
 // {
-//     case 1:
-//         Console.WriteLine("You selected Cardiology department");
-//         break;
-//     case 2:
-//         Console.WriteLine("You selected Neurology department");
-//         break;
-//     case 3:
-//         Console.WriteLine("You selected Orthopedics department");
-//         break;
-//     case 4:
-//         Console.WriteLine("You selected Dermatology department");
-//         break;
-//     case 5:
-//         Console.WriteLine("You selected Pediatrics department");
-//         break;
-//     default:
-//         Console.WriteLine("Invalid department selection");
-//         break;
-// }
-
-// Console.WriteLine("Enter a number: ");
-// int multiplicationNumber = Convert.ToInt32(Console.ReadLine());
-
-// Console.WriteLine("Multiplication table for your entered number:");
-// for (int i = 1; i <= 10; i++)
-// {
-//     Console.WriteLine($"{multiplicationNumber} x {i} = {(multiplicationNumber * i)}");
-// }
-
-// Console.WriteLine("Enter a number: ");
-// int sumOfNumber = Convert.ToInt32(Console.ReadLine());
-// int totalNumbers = 0;
-// int i = 1;
-// while (i <= sumOfNumber)
-// {
-//     totalNumbers = totalNumbers + i;
-//     i++;
-// }
-// Console.WriteLine($"Sum of Numbers from {i - sumOfNumber} to {sumOfNumber} : {totalNumbers}");
-
-// int choice;
-
-// do
-// {
-//     Console.WriteLine("============= Healthcare Appointment System ================");
-//     Console.WriteLine("1. Book Appointment");
-//     Console.WriteLine("2. View Appoinment");
-//     Console.WriteLine("3. Cancel Appointment");
-//     Console.WriteLine("4. Exit");
-//     Console.WriteLine("Enter your choice: ");
-//     choice = Convert.ToInt32(Console.ReadLine());
-//     switch (choice)
-//     {
-//         case 1:
-//             Console.WriteLine("Appointment Booking Selected");
-//             break;
-//         case 2:
-//             Console.WriteLine("View Appointment selected");
-//             break;
-//         case 3:
-//             Console.WriteLine("Cancelled Appointment selected");
-//             break;
-//         case 4:
-//             Console.WriteLine("Thank you for using the system");
-//             break;
-//         default:
-//             Console.WriteLine("Invalid choice. Please select between 1 and 4.");
-//             break;
-//     }
-// } while (choice != 4);
-
-// string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
-
-// Console.WriteLine("=========== Available Doctors ===========");
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-// Console.WriteLine($"Total Doctors: {doctors.Length}");
-
-// =================== Break and Continue =====================
-// string[] doctors = ["Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Deshmukh", "Dr. Mehta"];
-
-// Console.WriteLine("=========== Available Doctors ===========");
-// foreach (string doctor in doctors)
-// {
-//     if (doctor == "Dr. Kumar")
-//     {
-//         continue;
-//     }
-//     Console.WriteLine(doctor);
-// }
-
-// foreach (string doctor in doctors)
-// {
-//     if (doctor == "Dr. Deshmukh")
-//     {
-//         Console.WriteLine($"Searching for {doctor}");
-//         Console.WriteLine($"Doctor Found: {doctor}");
-//         break;
-//     }
-// }
-
-// void DisplayWelcomeMessage()
-// {
-//     Console.WriteLine("Welcome to Healthcare Appointment System");
-// }
-
-// DisplayWelcomeMessage();
-// DisplayWelcomeMessage();
-// DisplayWelcomeMessage();
-
-// void DisplayThankYouMessage()
-// {
-//     Console.WriteLine("Thank you for using Healthcare Appointment System");
-// }
-
-// DisplayThankYouMessage();
-
-// void DisplayDoctorDetails(
-//     string doctorName,
-//     string specialization,
-//     int experience,
-//     bool isAvailable
-// )
-// {
-//     Console.WriteLine("========== Doctor Details ==========");
-//     Console.WriteLine($"Doctor name: {doctorName}");
-//     Console.WriteLine($"Specialization: {specialization}");
-//     Console.WriteLine($"Year of Experience: {experience} years");
-//     Console.WriteLine($"Availability: {isAvailable}");
-// }
-
-// DisplayDoctorDetails("Dr. Sharma", "Cardiology", 15, true);
-// DisplayDoctorDetails("Dr. Patil", "Neurology", 10, false);
-// DisplayDoctorDetails("Dr. Kumar", "Orthopedics", 8, true);
-
-// decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
-// {
-//     return consultationFee + serviceCharge;
-// }
-
-// Console.WriteLine("Enter consultation fee: ");
-// decimal conFee = Convert.ToDecimal(Console.ReadLine());
-
-// Console.WriteLine("Enter service charge: ");
-// decimal serCharge = Convert.ToDecimal(Console.ReadLine());
-
-// decimal totalFee = CalculateAppointmentFee(conFee, serCharge);
-
-// Console.WriteLine($"Total Appointment Fee: {totalFee}");
-
-// ================== Method Overloading ==================
-
-// using System;
-
-// class Program
-// {
-// static void Main(string[] args)
-// {
-//     Console.WriteLine("Enter consultation fee: ");
-//     decimal conFee = Convert.ToDecimal(Console.ReadLine());
-
-//     Console.WriteLine("Enter service charge: ");
-//     decimal serCharge = Convert.ToDecimal(Console.ReadLine());
-
-//     Console.WriteLine("Enter emergency charge: ");
-//     decimal emergencyCharge = Convert.ToDecimal(Console.ReadLine());
-
-//     Console.WriteLine($"Basic Appointment Fee: {CalculateAppointmentFee(conFee)}");
-//     Console.WriteLine(
-//         $"Stamdard Appointment Fee: {CalculateAppointmentFee(conFee, serCharge)}"
-//     );
-//     Console.WriteLine(
-//         $"Emergency Appointment Fee: {CalculateAppointmentFee(conFee, serCharge, emergencyCharge)}"
-//     );
-// }
-
-// static decimal CalculateAppointmentFee(decimal consultationFee)
-// {
-//     return consultationFee;
-// }
-
-// static decimal CalculateAppointmentFee(decimal consultationFee, decimal serviceCharge)
-// {
-//     return consultationFee + serviceCharge;
-// }
-
-// static decimal CalculateAppointmentFee(
-//     decimal consultationFee,
-//     decimal serviceCharge,
-//     decimal emergencyCharge
-// )
-// {
-//     return consultationFee + serviceCharge + emergencyCharge;
-// }
-
-// static void Main(string[] args)
-// {
-//     BookAppointment("Rajdatta");
-//     BookAppointment("Rahul", "Cardiology");
-//     BookAppointment(patientName: "Priya", isEmergency: true, consultationFee: 1500m);
-// }
-
-// static void BookAppointment(
-//     string patientName,
-//     string department = "General Medicine",
-//     bool isEmergency = false,
-//     decimal consultationFee = 500m
-// )
-// {
-//     Console.WriteLine($"Patient Name: {patientName}");
-//     Console.WriteLine($"Department: {department}");
-//     Console.WriteLine($"Is Emergency: {isEmergency}");
-//     Console.WriteLine($"Consultation Fee: {consultationFee}");
-// }
-
-// }
-
-// string[] doctors = { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta", "Dr. Deshmukh" };
-
-// Console.WriteLine($"First Doctor: {doctors[0]}");
-// Console.WriteLine($"Last Doctor: {doctors[doctors.Length - 1]}");
-// doctors[2] = "Dr. Joshi";
-// Console.WriteLine("Updated Doctor List:");
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-
-// Console.WriteLine($"Total Doctors: {doctors.Length}");
-
-// Console.WriteLine("How many patients do you want to register?");
-
-// int patients = Convert.ToInt32(Console.ReadLine());
-
-// string[] patientsArr = new String[patients];
-
-// for (int i = 0; i < patients; i++)
-// {
-//     Console.WriteLine($"Enter patient {i + 1}");
-//     patientsArr[i] = Console.ReadLine() ?? "";
-// }
-
-// Console.WriteLine("======= Registered Patients ========");
-// foreach (string patient in patientsArr)
-// {
-//     Console.WriteLine(patient);
-// }
-// Console.WriteLine($"Total Registered Patients: {patients}");
-
-// Console.WriteLine("Enter details of 5 doctors?");
-
-// List<string> doctors = new();
-
-// for (int i = 0; i < 5; i++)
-// {
-//     Console.WriteLine($"Enter patient {i + 1}");
-//     doctors.Add(Console.ReadLine() ?? "");
-// }
-
-// Console.WriteLine("======= Original Doctor List ========");
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-// bool isRemoved = doctors.Remove("Dr. Kumar");
-// if (isRemoved)
-// {
-//     Console.WriteLine("Dr. Kumar removed successfully");
-// }
-// else
-// {
-//     Console.WriteLine("Dr. Kumar not found");
-// }
-
-// Console.WriteLine($"Dr. Patil exists: {doctors.Contains("Dr. Patil")}");
-// Console.WriteLine("======= Updated Doctor List ========");
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-// Console.WriteLine($"Total Doctors: {doctors.Count}");
-
-// List<string> doctors = new() { "Dr. Sharma", "Dr. Patil", "Dr. Kumar", "Dr. Mehta" };
-
-// doctors.Insert(1, "Dr. Joshi");
-// doctors.RemoveAt(3);
-// int indexDoc = doctors.IndexOf("Dr. Mehta");
-// Console.WriteLine($"Dr. Mehta found at index: {indexDoc}");
-// if (doctors.Contains("Dr. Kumar"))
-// {
-//     Console.WriteLine("Dr. Kumar found");
-// }
-// else
-// {
-//     Console.WriteLine("Dr. Kumar not found");
-// }
-// Console.WriteLine("======= Updated Doctor List ========");
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-// Console.WriteLine($"Total Doctors: {doctors.Count}");
-
-// List<string> doctors = new()
-// {
-//     "Dr. Sharma",
-//     "Dr. Patil",
-//     "Dr. Kumar",
-//     "Dr. Mehta",
-//     "Dr. Deshmukh",
-// };
-
-// Console.WriteLine("======= Original Doctor List ========");
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-
-// Console.WriteLine("======= Alphabetically Sorted Doctors ========");
-// doctors.Sort();
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-
-// Console.WriteLine("======= Reverse Alphabetically Order ========");
-// doctors.Reverse();
-// foreach (string doctor in doctors)
-// {
-//     Console.WriteLine(doctor);
-// }
-
-// Console.WriteLine($"Total Doctors: {doctors.Count}");
-
-// try
-// {
-//     Console.WriteLine("Enter your age");
-//     int age = Convert.ToInt32(Console.ReadLine());
-//     Console.WriteLine($"Your age is {age}");
-// }
-// catch (FormatException)
-// {
-//     Console.WriteLine("Invalid input. Please enter a valid age.");
-// }
-
-// try
-// {
-//     Console.WriteLine("Enter patient's age");
-//     int age = Convert.ToInt32(Console.ReadLine());
-//     if (age >= 18)
-//     {
-//         Console.WriteLine("Patient is an adult");
-//     }
-//     else
-//     {
-//         Console.WriteLine("Patient is minor");
-//     }
-// }
-// catch (FormatException)
-// {
-//     Console.WriteLine("Invalid input. Please enter a valid age.");
-// }
-// finally
-// {
-//     Console.WriteLine("Patient age verification completed");
-// }
-
-// ================== Healthcare Consultation Fee Calculator =======================
-// try
-// {
-//     Console.WriteLine("Enter total consultation fee: ");
-//     int consultationFee = Convert.ToInt32(Console.ReadLine());
-//     Console.WriteLine("Enter number of patients: ");
-//     int noOfPatients = Convert.ToInt32(Console.ReadLine());
-//     int conFeePerPatient = consultationFee / noOfPatients;
-//     Console.WriteLine($"Consultation Fee Per Patient: {conFeePerPatient}");
-// }
-// catch (FormatException)
-// {
-//     Console.WriteLine("Please enter valid numbers.");
-// }
-// catch (DivideByZeroException)
-// {
-//     Console.WriteLine("Cannot divide by zero.");
-// }
-// catch (OverflowException)
-// {
-//     Console.WriteLine("Number is too large or too small.");
-// }
-// finally
-// {
-//     Console.WriteLine("Calculation process completed");
-// }
-
-// ================== Healthcare Patient Age Validation =======================
-
-// Console.WriteLine("Enter patient's age");
-// string? input = Console.ReadLine();
-// bool isValidAge = int.TryParse(input, out int age);
-// if (isValidAge)
-// {
-//     if (age >= 18)
-//     {
-//         Console.WriteLine("Patient is an adult");
-//     }
-//     else if (age < 0)
-//     {
-//         Console.WriteLine("Age cannot be negative");
-//     }
-//     else
-//     {
-//         Console.WriteLine("Patient is a minor");
-//     }
-// }
-// else
-// {
-//     Console.WriteLine("Please enter a valid age.");
-// }
-
-// ======================== OOPS ===========================
-
-// class Doctor
-// {
-//     public string Name { get; set; } = "";
-//     public string Specialization { get; set; } = "";
-//     public int Experience { get; set; }
-//     public bool IsAvailable { get; set; }
-// }
-
-// class Program
-// {
-//     static void Main(string[] args)
-//     {
-//         Doctor doctor1 = new Doctor();
-
-//         doctor1.Name = "Rajdatta";
-//         doctor1.Specialization = "Orthopedics";
-//         doctor1.Experience = 18;
-//         doctor1.IsAvailable = true;
-
-//         Doctor doctor2 = new Doctor();
-
-//         doctor2.Name = "Amol";
-//         doctor2.Specialization = "Orthopedics";
-//         doctor2.Experience = 19;
-//         doctor2.IsAvailable = true;
-
-//         Console.WriteLine("=============== Doctor1 Details ==================");
-//         Console.WriteLine($"Doctor Name: {doctor1.Name}");
-//         Console.WriteLine($"Doctor Specialization: {doctor1.Specialization}");
-//         Console.WriteLine($"Doctor Experience: {doctor1.Experience}");
-//         Console.WriteLine($"Doctor is available: {doctor1.IsAvailable}");
-
-//         Console.WriteLine("=============== Doctor2 Details ==================");
-//         Console.WriteLine($"Doctor Name: {doctor2.Name}");
-//         Console.WriteLine($"Doctor Specialization: {doctor2.Specialization}");
-//         Console.WriteLine($"Doctor Experience: {doctor2.Experience}");
-//         Console.WriteLine($"Doctor is available: {doctor2.IsAvailable}");
-//     }
-// }
-
-// class Doctors
-// {
-//     public string Name { get; set; } = "";
-
-//     private int experience;
-
-//     public int Experience
-//     {
-//         get { return experience; }
-//         set
-//         {
-//             if (value >= 0)
-//             {
-//                 experience = value;
-//             }
-//             else
-//             {
-//                 Console.WriteLine("Experience cannot be negative");
-//                 Console.WriteLine($"Experience after invalid update: {experience}");
-//             }
-//         }
-//     }
-
-//     public bool IsAvailable { get; set; }
-// }
-
-// class Program
-// {
-//     static void Main(string[] args)
-//     {
-//         Doctors doctor = new Doctors();
-//         doctor.Name = "Rajdatta";
-//         doctor.Experience = 15;
-//         doctor.IsAvailable = true;
-
-//         Console.WriteLine($"Doctor Name: {doctor.Name}");
-//         Console.WriteLine($"Experience: {doctor.Experience}");
-//         Console.WriteLine($"Available: {doctor.IsAvailable}");
-
-//         doctor.Experience = -5;
-//     }
-// }
-
-// =================== Constructors ===============================
-// class Doctors
-// {
-//     public string Name { get; set; } = "";
-//     public string Specialization { get; set; }
-//     public int Experience { get; set; }
-//     public bool IsAvailable { get; set; }
-
-//     public Doctors(string name, string specialization, int experience, bool isAvailable)
-//     {
-//         Name = name;
-//         Specialization = specialization;
-//         Experience = experience;
-//         IsAvailable = isAvailable;
-//     }
-// }
-
-// class Program
-// {
-//     static void Main(string[] args)
-//     {
-//         Doctors doctor1 = new Doctors("Rajdatta", "Orthopedics", 15, true);
-//         Doctors doctor2 = new Doctors("Amol", "Pediatrics", 12, true);
-
-//         Console.WriteLine("============= Doctor1 ==============");
-//         Console.WriteLine($"Doctor Name: {doctor1.Name}");
-//         Console.WriteLine($"Specialization: {doctor1.Specialization}");
-//         Console.WriteLine($"Experience: {doctor1.Experience}");
-//         Console.WriteLine($"Available: {doctor1.IsAvailable}");
-
-//         Console.WriteLine("============= Doctor2 ==============");
-//         Console.WriteLine($"Doctor Name: {doctor2.Name}");
-//         Console.WriteLine($"Specialization: {doctor2.Specialization}");
-//         Console.WriteLine($"Experience: {doctor2.Experience}");
-//         Console.WriteLine($"Available: {doctor2.IsAvailable}");
-//     }
-// }
-
-// =================== Constructor Overloading ===================
-// class Doctors
-// {
-//     public string Name { get; set; } = "";
-//     public string Specialization { get; set; } = "";
-//     public int Experience { get; set; }
-//     public bool IsAvailable { get; set; }
-
-//     public Doctors()
-//     {
-//         Name = "Unknown";
-//         Specialization = "General Medicine";
-//         Experience = 0;
-//         IsAvailable = false;
-//     }
-
-//     public Doctors(string name, string specialization)
-//     {
-//         Name = name;
-//         Specialization = specialization;
-//         Experience = 0;
-//         IsAvailable = false;
-//     }
-
-//     public Doctors(string name, string specialization, int experience, bool isAvailable)
-//     {
-//         Name = name;
-//         Specialization = specialization;
-//         Experience = experience;
-//         IsAvailable = isAvailable;
-//     }
-// }
-
-// class Program
-// {
-//     static void Main(string[] args)
-//     {
-//         Doctors doctor1 = new Doctors();
-//         Doctors doctor2 = new Doctors("Rajdatta", "Orthopedics");
-//         Doctors doctor3 = new Doctors("Amol", "Pediatrics", 12, true);
-
-//         Console.WriteLine("============= Doctor1 ==============");
-//         Console.WriteLine($"Doctor Name: {doctor1.Name}");
-//         Console.WriteLine($"Specialization: {doctor1.Specialization}");
-//         Console.WriteLine($"Experience: {doctor1.Experience}");
-//         Console.WriteLine($"Available: {doctor1.IsAvailable}");
-
-//         Console.WriteLine("============= Doctor2 ==============");
-//         Console.WriteLine($"Doctor Name: {doctor2.Name}");
-//         Console.WriteLine($"Specialization: {doctor2.Specialization}");
-//         Console.WriteLine($"Experience: {doctor2.Experience}");
-//         Console.WriteLine($"Available: {doctor2.IsAvailable}");
-
-//         Console.WriteLine("============= Doctor3 ==============");
-//         Console.WriteLine($"Doctor Name: {doctor3.Name}");
-//         Console.WriteLine($"Specialization: {doctor3.Specialization}");
-//         Console.WriteLine($"Experience: {doctor3.Experience}");
-//         Console.WriteLine($"Available: {doctor3.IsAvailable}");
-//     }
-// }
-
-// ================ Encapsulation ================
-// class Patient
-// {
-//     public string Name { get; set; }
 //     private string medicalHistory = "";
 
 //     public void UpdateMedicalHistory(string history)
@@ -811,9 +871,12 @@
 //         }
 //     }
 
-//     public string GetMedicalHistory()
+//     public void DisplayPatientDetails()
 //     {
-//         return medicalHistory;
+//         Console.WriteLine("========= Patient Details =========");
+//         Console.WriteLine($"Name: {Name}");
+//         Console.WriteLine($"Age: {age}");
+//         Console.WriteLine($"Medical History: {medicalHistory}");
 //     }
 // }
 
@@ -821,62 +884,36 @@
 // {
 //     static void Main(string[] args)
 //     {
-//         Patient pat1 = new Patient();
-//         pat1.Name = "Pathik";
-//         pat1.UpdateMedicalHistory("Diabeties");
-//         Patient pat2 = new Patient();
-//         pat2.Name = "Amol";
-
-//         Console.WriteLine("============= Patient 1 ==============");
-//         Console.WriteLine($"Patient Name: {pat1.Name}");
-//         Console.WriteLine($"Medical History: {pat1.GetMedicalHistory()}");
-//         Console.WriteLine($"Medical history after invalid update : {pat1.GetMedicalHistory()}");
-
-//         Console.WriteLine("============= Patient 2 ==============");
-//         Console.WriteLine($"Patient Name: {pat2.Name}");
-//         Console.WriteLine($"Medical History: {pat2.GetMedicalHistory()}");
-//         pat2.UpdateMedicalHistory("");
-//         Console.WriteLine($"Medical history after invalid update : {pat2.GetMedicalHistory()}");
+//         Patient patient = new Patient();
+//         patient.Name = "Pathik";
+//         patient.SetAge(40);
+//         patient.UpdateMedicalHistory("Diabetes");
+//         patient.DisplayPatientDetails();
 //     }
 // }
 
-// =============== Access Modifiers ===================
-class Person
+// =================== Internal Access Modifier ====================
+
+internal class Hospital
 {
-    public string Name { get; set; } = "";
-    protected int age;
+    internal string HospitalName { get; set; } = "";
+    internal string Location { get; set; } = "";
+    private int totalDoctors;
 
-    public void SetAge(int value)
+    internal void SetTotalDoctors(int count)
     {
-        if (value >= 0)
+        if (count > 0)
         {
-            age = value;
-        }
-    }
-}
-
-class Patient : Person
-{
-    private string medicalHistory = "";
-
-    public void UpdateMedicalHistory(string history)
-    {
-        if (!string.IsNullOrWhiteSpace(history))
-        {
-            medicalHistory = history;
-        }
-        else
-        {
-            Console.WriteLine("Medical history cannot be empty");
+            totalDoctors = count;
         }
     }
 
-    public void DisplayPatientDetails()
+    internal void DisplayHospitalDetails()
     {
-        Console.WriteLine("========= Patient Details =========");
-        Console.WriteLine($"Name: {Name}");
-        Console.WriteLine($"Age: {age}");
-        Console.WriteLine($"Medical History: {medicalHistory}");
+        Console.WriteLine("============== Hospital Details ===============");
+        Console.WriteLine($"Hospital Name: {HospitalName}");
+        Console.WriteLine($"Location: {Location}");
+        Console.WriteLine($"Total Doctors: {totalDoctors}");
     }
 }
 
@@ -884,10 +921,12 @@ class Program
 {
     static void Main(string[] args)
     {
-        Patient patient = new Patient();
-        patient.Name = "Pathik";
-        patient.SetAge(40);
-        patient.UpdateMedicalHistory("Diabetes");
-        patient.DisplayPatientDetails();
+        Hospital hospital = new Hospital();
+        hospital.HospitalName = "City Hospital";
+        hospital.Location = "Pune";
+        hospital.SetTotalDoctors(25);
+        hospital.DisplayHospitalDetails();
+        hospital.SetTotalDoctors(-5);
+        hospital.DisplayHospitalDetails();
     }
 }
